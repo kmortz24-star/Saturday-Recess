@@ -1,0 +1,2071 @@
+[
+  {
+    "name": "Newer Animated Movies",
+    "type": "movie",
+    "items": [
+      {
+        "id": "tt18270542",
+        "name": "Ray Gunn",
+        "year": "2026",
+        "rank": 1,
+        "type": "movie"
+      },
+      {
+        "id": "tt2321555",
+        "name": "The Cat in the Hat",
+        "year": "2026",
+        "rank": 2,
+        "type": "movie"
+      },
+      {
+        "id": "tt2056785",
+        "name": "Wildwood",
+        "year": "2026",
+        "rank": 3,
+        "type": "movie"
+      },
+      {
+        "id": "tt32557122",
+        "name": "The Angry Birds Movie 3",
+        "year": "2026",
+        "rank": 4,
+        "type": "movie"
+      },
+      {
+        "id": "tt29355505",
+        "name": "Toy Story 5",
+        "year": "2026",
+        "rank": 5,
+        "type": "movie"
+      },
+      {
+        "id": "tt1756855",
+        "name": "Coyote vs. Acme",
+        "year": "2026",
+        "rank": 6,
+        "type": "movie"
+      },
+      {
+        "id": "tt38077943",
+        "name": "Hexed",
+        "year": "2026",
+        "rank": 7,
+        "type": "movie"
+      },
+      {
+        "id": "tt9362722",
+        "name": "Spider-Man: Across the Spider-Verse",
+        "year": "2023",
+        "rank": 8,
+        "type": "movie"
+      },
+      {
+        "id": "tt18259538",
+        "name": "The Legend of Aang: The Last Airbender",
+        "year": "2026",
+        "rank": 9,
+        "type": "movie"
+      },
+      {
+        "id": "tt26443597",
+        "name": "Zootopia 2",
+        "year": "2025",
+        "rank": 10,
+        "type": "movie"
+      },
+      {
+        "id": "tt29623480",
+        "name": "The Wild Robot",
+        "year": "2024",
+        "rank": 11,
+        "type": "movie"
+      },
+      {
+        "id": "tt14413964",
+        "name": "Steps",
+        "year": "2026",
+        "rank": 12,
+        "type": "movie"
+      },
+      {
+        "id": "tt27613895",
+        "name": "GOAT",
+        "year": "2026",
+        "rank": 13,
+        "type": "movie"
+      },
+      {
+        "id": "tt28650488",
+        "name": "The Super Mario Galaxy Movie",
+        "year": "2026",
+        "rank": 14,
+        "type": "movie"
+      },
+      {
+        "id": "tt32890033",
+        "name": "Minions & Monsters",
+        "year": "2026",
+        "rank": 15,
+        "type": "movie"
+      },
+      {
+        "id": "tt22022452",
+        "name": "Inside Out 2",
+        "year": "2024",
+        "rank": 16,
+        "type": "movie"
+      },
+      {
+        "id": "tt26443616",
+        "name": "Hoppers",
+        "year": "2026",
+        "rank": 17,
+        "type": "movie"
+      },
+      {
+        "id": "tt36583977",
+        "name": "Forgotten Island",
+        "year": "2026",
+        "rank": 18,
+        "type": "movie"
+      },
+      {
+        "id": "tt29552248",
+        "name": "Swapped",
+        "year": "2026",
+        "rank": 19,
+        "type": "movie"
+      },
+      {
+        "id": "tt14205554",
+        "name": "KPop Demon Hunters",
+        "year": "2025",
+        "rank": 20,
+        "type": "movie"
+      },
+      {
+        "id": "tt4772188",
+        "name": "Flow",
+        "year": "2024",
+        "rank": 21,
+        "type": "movie"
+      },
+      {
+        "id": "tt3915174",
+        "name": "Puss in Boots: The Last Wish",
+        "year": "2022",
+        "rank": 22,
+        "type": "movie"
+      },
+      {
+        "id": "tt6718170",
+        "name": "The Super Mario Bros. Movie",
+        "year": "2023",
+        "rank": 23,
+        "type": "movie"
+      },
+      {
+        "id": "tt34956443",
+        "name": "Ne Zha 2",
+        "year": "2025",
+        "rank": 24,
+        "type": "movie"
+      },
+      {
+        "id": "tt21692408",
+        "name": "Kung Fu Panda 4",
+        "year": "2024",
+        "rank": 25,
+        "type": "movie"
+      },
+      {
+        "id": "tt7510222",
+        "name": "Despicable Me 4",
+        "year": "2024",
+        "rank": 26,
+        "type": "movie"
+      },
+      {
+        "id": "tt2953050",
+        "name": "Encanto",
+        "year": "2021",
+        "rank": 27,
+        "type": "movie"
+      },
+      {
+        "id": "tt13622970",
+        "name": "Moana 2",
+        "year": "2024",
+        "rank": 28,
+        "type": "movie"
+      },
+      {
+        "id": "tt34512981",
+        "name": "Ice Age: Boiling Point",
+        "year": "2027",
+        "rank": 29,
+        "type": "movie"
+      },
+      {
+        "id": "tt12801262",
+        "name": "Luca",
+        "year": "2021",
+        "rank": 30,
+        "type": "movie"
+      },
+      {
+        "id": "tt48503221",
+        "name": "Diary of a Wimpy Kid: The Getaway",
+        "year": "2026",
+        "rank": 31,
+        "type": "movie"
+      },
+      {
+        "id": "tt29356163",
+        "name": "PAW Patrol: The Dino Movie",
+        "year": "2026",
+        "rank": 32,
+        "type": "movie"
+      },
+      {
+        "id": "tt6113186",
+        "name": "Shrek 5",
+        "year": "2027",
+        "rank": 33,
+        "type": "movie"
+      },
+      {
+        "id": "tt5113044",
+        "name": "Minions: The Rise of Gru",
+        "year": "2022",
+        "rank": 34,
+        "type": "movie"
+      },
+      {
+        "id": "tt15789038",
+        "name": "Elemental",
+        "year": "2023",
+        "rank": 35,
+        "type": "movie"
+      },
+      {
+        "id": "tt6467266",
+        "name": "Sing 2",
+        "year": "2021",
+        "rank": 36,
+        "type": "movie"
+      },
+      {
+        "id": "tt8097030",
+        "name": "Turning Red",
+        "year": "2022",
+        "rank": 37,
+        "type": "movie"
+      },
+      {
+        "id": "tt5109280",
+        "name": "Raya and the Last Dragon",
+        "year": "2021",
+        "rank": 38,
+        "type": "movie"
+      },
+      {
+        "id": "tt10954718",
+        "name": "Dog Man",
+        "year": "2025",
+        "rank": 39,
+        "type": "movie"
+      },
+      {
+        "id": "tt9848626",
+        "name": "Hotel Transylvania: Transformania",
+        "year": "2022",
+        "rank": 40,
+        "type": "movie"
+      },
+      {
+        "id": "tt4900148",
+        "name": "Elio",
+        "year": "2025",
+        "rank": 41,
+        "type": "movie"
+      },
+      {
+        "id": "tt7979580",
+        "name": "The Mitchells vs. the Machines",
+        "year": "2021",
+        "rank": 42,
+        "type": "movie"
+      },
+      {
+        "id": "tt13186482",
+        "name": "Mufasa: The Lion King",
+        "year": "2024",
+        "rank": 43,
+        "type": "movie"
+      },
+      {
+        "id": "tt8115900",
+        "name": "The Bad Guys",
+        "year": "2022",
+        "rank": 44,
+        "type": "movie"
+      },
+      {
+        "id": "tt15837338",
+        "name": "PAW Patrol: The Mighty Movie",
+        "year": "2023",
+        "rank": 45,
+        "type": "movie"
+      },
+      {
+        "id": "tt30017619",
+        "name": "The Bad Guys 2",
+        "year": "2025",
+        "rank": 46,
+        "type": "movie"
+      },
+      {
+        "id": "tt5779228",
+        "name": "The Garfield Movie",
+        "year": "2024",
+        "rank": 47,
+        "type": "movie"
+      },
+      {
+        "id": "tt8864596",
+        "name": "Transformers One",
+        "year": "2024",
+        "rank": 48,
+        "type": "movie"
+      },
+      {
+        "id": "tt14855468",
+        "name": "That Christmas",
+        "year": "2024",
+        "rank": 49,
+        "type": "movie"
+      },
+      {
+        "id": "tt11304740",
+        "name": "Wish",
+        "year": "2023",
+        "rank": 50,
+        "type": "movie"
+      },
+      {
+        "id": "tt7214954",
+        "name": "Luck",
+        "year": "2022",
+        "rank": 51,
+        "type": "movie"
+      },
+      {
+        "id": "tt11832046",
+        "name": "PAW Patrol: The Movie",
+        "year": "2021",
+        "rank": 52,
+        "type": "movie"
+      },
+      {
+        "id": "tt6495056",
+        "name": "Migration",
+        "year": "2023",
+        "rank": 53,
+        "type": "movie"
+      },
+      {
+        "id": "tt36841161",
+        "name": "Shaun the Sheep: The Beast of Mossy Bottom",
+        "year": "2026",
+        "rank": 54,
+        "type": "movie"
+      },
+      {
+        "id": "tt3513500",
+        "name": "Chip 'n Dale: Rescue Rangers",
+        "year": "2022",
+        "rank": 55,
+        "type": "movie"
+      },
+      {
+        "id": "tt10298810",
+        "name": "Lightyear",
+        "year": "2022",
+        "rank": 56,
+        "type": "movie"
+      },
+      {
+        "id": "tt23572848",
+        "name": "The SpongeBob Movie: Search for SquarePants",
+        "year": "2025",
+        "rank": 57,
+        "type": "movie"
+      },
+      {
+        "id": "tt5755238",
+        "name": "Leo",
+        "year": "2023",
+        "rank": 58,
+        "type": "movie"
+      },
+      {
+        "id": "tt53142050",
+        "name": "Sing: Holiday Dance-Off",
+        "year": "2026",
+        "rank": 59,
+        "type": "movie"
+      },
+      {
+        "id": "tt1361336",
+        "name": "Tom & Jerry",
+        "year": "2021",
+        "rank": 60,
+        "type": "movie"
+      },
+      {
+        "id": "tt13634480",
+        "name": "The Ice Age Adventures of Buck Wild",
+        "year": "2022",
+        "rank": 61,
+        "type": "movie"
+      },
+      {
+        "id": "tt6932874",
+        "name": "The Boss Baby: Family Business",
+        "year": "2021",
+        "rank": 62,
+        "type": "movie"
+      },
+      {
+        "id": "tt9288046",
+        "name": "The Sea Beast",
+        "year": "2022",
+        "rank": 63,
+        "type": "movie"
+      },
+      {
+        "id": "tt3554046",
+        "name": "Space Jam: A New Legacy",
+        "year": "2021",
+        "rank": 64,
+        "type": "movie"
+      },
+      {
+        "id": "tt22667880",
+        "name": "The Boy, the Mole, the Fox and the Horse",
+        "year": "2022",
+        "rank": 65,
+        "type": "movie"
+      },
+      {
+        "id": "tt2467700",
+        "name": "Animal Farm",
+        "year": "2026",
+        "rank": 66,
+        "type": "movie"
+      },
+      {
+        "id": "tt10298840",
+        "name": "Strange World",
+        "year": "2022",
+        "rank": 67,
+        "type": "movie"
+      },
+      {
+        "id": "tt1488589",
+        "name": "Guillermo del Toro's Pinocchio",
+        "year": "2022",
+        "rank": 68,
+        "type": "movie"
+      },
+      {
+        "id": "tt43589736",
+        "name": "Mickey's Home Alone",
+        "year": "2026",
+        "rank": 69,
+        "type": "movie"
+      },
+      {
+        "id": "tt14362112",
+        "name": "Trolls Band Together",
+        "year": "2023",
+        "rank": 70,
+        "type": "movie"
+      },
+      {
+        "id": "tt8589698",
+        "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+        "year": "2023",
+        "rank": 71,
+        "type": "movie"
+      },
+      {
+        "id": "tt18069420",
+        "name": "Smurfs",
+        "year": "2025",
+        "rank": 72,
+        "type": "movie"
+      },
+      {
+        "id": "tt13429870",
+        "name": "Robot Dreams",
+        "year": "2023",
+        "rank": 73,
+        "type": "movie"
+      },
+      {
+        "id": "tt15678738",
+        "name": "David",
+        "year": "2025",
+        "rank": 74,
+        "type": "movie"
+      },
+      {
+        "id": "tt7504818",
+        "name": "Ron's Gone Wrong",
+        "year": "2021",
+        "rank": 75,
+        "type": "movie"
+      },
+      {
+        "id": "tt17163970",
+        "name": "Wallace & Gromit: Vengeance Most Fowl",
+        "year": "2024",
+        "rank": 76,
+        "type": "movie"
+      },
+      {
+        "id": "tt5562070",
+        "name": "Wish Dragon",
+        "year": "2021",
+        "rank": 77,
+        "type": "movie"
+      },
+      {
+        "id": "tt19500164",
+        "name": "Nimona",
+        "year": "2023",
+        "rank": 78,
+        "type": "movie"
+      },
+      {
+        "id": "tt20917338",
+        "name": "Scrooge: A Christmas Carol",
+        "year": "2022",
+        "rank": 79,
+        "type": "movie"
+      },
+      {
+        "id": "tt43621069",
+        "name": "Lilo & Scratch",
+        "year": "2026",
+        "rank": 80,
+        "type": "movie"
+      },
+      {
+        "id": "tt8337264",
+        "name": "Chicken Run: Dawn of the Nugget",
+        "year": "2023",
+        "rank": 81,
+        "type": "movie"
+      },
+      {
+        "id": "tt8912936",
+        "name": "DC League of Super-Pets",
+        "year": "2022",
+        "rank": 82,
+        "type": "movie"
+      },
+      {
+        "id": "tt10364034",
+        "name": "Miraculous: Ladybug & Cat Noir, The Movie",
+        "year": "2023",
+        "rank": 83,
+        "type": "movie"
+      },
+      {
+        "id": "tmdb:1827764",
+        "name": "Family Guy The Peter Clause",
+        "year": "2026",
+        "rank": 84,
+        "type": "movie"
+      },
+      {
+        "id": "tmdb:1876373",
+        "name": "Doctor Doom vs. Avengers",
+        "year": "2026",
+        "rank": 85,
+        "type": "movie"
+      },
+      {
+        "id": "tt29612071",
+        "name": "Charlie the Wonderdog",
+        "year": "2025",
+        "rank": 86,
+        "type": "movie"
+      },
+      {
+        "id": "tt36639956",
+        "name": "Iron Boy",
+        "year": "2026",
+        "rank": 87,
+        "type": "movie"
+      },
+      {
+        "id": "tt14883538",
+        "name": "Arco",
+        "year": "2025",
+        "rank": 88,
+        "type": "movie"
+      },
+      {
+        "id": "tt47791876",
+        "name": "Snoopy Presents: 12 Days of Snoopy",
+        "year": "2026",
+        "rank": 89,
+        "type": "movie"
+      },
+      {
+        "id": "tt27672817",
+        "name": "In Waves",
+        "year": "2026",
+        "rank": 90,
+        "type": "movie"
+      },
+      {
+        "id": "tt37185884",
+        "name": "Tom and Jerry: Forbidden Compass",
+        "year": "2025",
+        "rank": 91,
+        "type": "movie"
+      },
+      {
+        "id": "tt27155038",
+        "name": "Ruby Gillman, Teenage Kraken",
+        "year": "2023",
+        "rank": 92,
+        "type": "movie"
+      },
+      {
+        "id": "tt15339456",
+        "name": "Marcel the Shell with Shoes On",
+        "year": "2022",
+        "rank": 93,
+        "type": "movie"
+      },
+      {
+        "id": "tt7967302",
+        "name": "The King of Kings",
+        "year": "2025",
+        "rank": 94,
+        "type": "movie"
+      },
+      {
+        "id": "tt31339071",
+        "name": "CoComelon: The Movie",
+        "year": "2027",
+        "rank": 95,
+        "type": "movie"
+      },
+      {
+        "id": "tt20259240",
+        "name": "Cloud Girl",
+        "year": "2026",
+        "rank": 96,
+        "type": "movie"
+      },
+      {
+        "id": "tt36639986",
+        "name": "I Am Frankelda",
+        "year": "2025",
+        "rank": 97,
+        "type": "movie"
+      },
+      {
+        "id": "tt6338498",
+        "name": "Vivo",
+        "year": "2021",
+        "rank": 98,
+        "type": "movie"
+      },
+      {
+        "id": "tt15091284",
+        "name": "Pil's Adventures",
+        "year": "2021",
+        "rank": 99,
+        "type": "movie"
+      },
+      {
+        "id": "tt29259099",
+        "name": "Miraculous World: Paris, Tales of Shadybug and Claw Noir",
+        "year": "2023",
+        "rank": 100,
+        "type": "movie"
+      },
+      {
+        "id": "tt12532368",
+        "name": "Chickenhare and the Hamster of Darkness",
+        "year": "2022",
+        "rank": 101,
+        "type": "movie"
+      },
+      {
+        "id": "tt33996352",
+        "name": "Miss Moxy",
+        "year": "2025",
+        "rank": 102,
+        "type": "movie"
+      },
+      {
+        "id": "tt13834480",
+        "name": "Diary of a Wimpy Kid",
+        "year": "2021",
+        "rank": 103,
+        "type": "movie"
+      },
+      {
+        "id": "tt11125620",
+        "name": "The Addams Family 2",
+        "year": "2021",
+        "rank": 104,
+        "type": "movie"
+      },
+      {
+        "id": "tt43141030",
+        "name": "Yellow Mirror",
+        "year": "2026",
+        "rank": 105,
+        "type": "movie"
+      },
+      {
+        "id": "tt4556264",
+        "name": "Scarygirl",
+        "year": "2023",
+        "rank": 106,
+        "type": "movie"
+      },
+      {
+        "id": "tt28066777",
+        "name": "Orion and the Dark",
+        "year": "2024",
+        "rank": 107,
+        "type": "movie"
+      },
+      {
+        "id": "tt9900816",
+        "name": "The Velveteen Rabbit",
+        "year": "2023",
+        "rank": 108,
+        "type": "movie"
+      },
+      {
+        "id": "tt13623880",
+        "name": "Night at the Museum: Kahmunrah Rises Again",
+        "year": "2022",
+        "rank": 109,
+        "type": "movie"
+      },
+      {
+        "id": "tt27865284",
+        "name": "Snoopy Presents: One-of-a-Kind Marcie",
+        "year": "2023",
+        "rank": 110,
+        "type": "movie"
+      },
+      {
+        "id": "tt29195117",
+        "name": "Justice League: Crisis on Infinite Earths Part One",
+        "year": "2024",
+        "rank": 111,
+        "type": "movie"
+      },
+      {
+        "id": "tt23063732",
+        "name": "Saving Bikini Bottom: The Sandy Cheeks Movie",
+        "year": "2024",
+        "rank": 112,
+        "type": "movie"
+      },
+      {
+        "id": "tt8430054",
+        "name": "Flee",
+        "year": "2021",
+        "rank": 113,
+        "type": "movie"
+      },
+      {
+        "id": "tt27604215",
+        "name": "In Your Dreams",
+        "year": "2025",
+        "rank": 114,
+        "type": "movie"
+      },
+      {
+        "id": "tt9471678",
+        "name": "Ultraman: Rising",
+        "year": "2024",
+        "rank": 115,
+        "type": "movie"
+      },
+      {
+        "id": "tt19811010",
+        "name": "The Remarkable Life of Ibelin",
+        "year": "2024",
+        "rank": 116,
+        "type": "movie"
+      },
+      {
+        "id": "tt13701202",
+        "name": "Miraculous World: London, At the Edge of Time",
+        "year": "2024",
+        "rank": 117,
+        "type": "movie"
+      },
+      {
+        "id": "tt15857304",
+        "name": "Shaun the Sheep: The Flight Before Christmas",
+        "year": "2021",
+        "rank": 118,
+        "type": "movie"
+      },
+      {
+        "id": "tt7215232",
+        "name": "Spellbound",
+        "year": "2024",
+        "rank": 119,
+        "type": "movie"
+      },
+      {
+        "id": "tt13575806",
+        "name": "Back to the Outback",
+        "year": "2021",
+        "rank": 120,
+        "type": "movie"
+      },
+      {
+        "id": "tt32214143",
+        "name": "Gabby's Dollhouse: The Movie",
+        "year": "2025",
+        "rank": 121,
+        "type": "movie"
+      },
+      {
+        "id": "tt43679852",
+        "name": "LEGO Star Wars: The Mandalorian",
+        "year": "2026",
+        "rank": 122,
+        "type": "movie"
+      },
+      {
+        "id": "tt8337158",
+        "name": "Rumble",
+        "year": "2021",
+        "rank": 123,
+        "type": "movie"
+      },
+      {
+        "id": "tt15476620",
+        "name": "Ciao Alberto",
+        "year": "2021",
+        "rank": 124,
+        "type": "movie"
+      },
+      {
+        "id": "tt33130902",
+        "name": "The Bad Guys: Haunted Heist",
+        "year": "2024",
+        "rank": 125,
+        "type": "movie"
+      },
+      {
+        "id": "tt6685538",
+        "name": "Mavka: The Forest Song",
+        "year": "2023",
+        "rank": 126,
+        "type": "movie"
+      },
+      {
+        "id": "tt25434854",
+        "name": "Deep Sea",
+        "year": "2023",
+        "rank": 127,
+        "type": "movie"
+      },
+      {
+        "id": "tt27712788",
+        "name": "Babylon 5: The Road Home",
+        "year": "2023",
+        "rank": 128,
+        "type": "movie"
+      },
+      {
+        "id": "tt23177868",
+        "name": "Mummies",
+        "year": "2023",
+        "rank": 129,
+        "type": "movie"
+      },
+      {
+        "id": "tt15847828",
+        "name": "Diary of a Wimpy Kid: Rodrick Rules",
+        "year": "2022",
+        "rank": 130,
+        "type": "movie"
+      },
+      {
+        "id": "tt28035641",
+        "name": "Once Upon a Studio",
+        "year": "2023",
+        "rank": 131,
+        "type": "movie"
+      },
+      {
+        "id": "tt29544253",
+        "name": "Night of the Zoopocalypse",
+        "year": "2025",
+        "rank": 132,
+        "type": "movie"
+      },
+      {
+        "id": "tt11084896",
+        "name": "Spirit Untamed",
+        "year": "2021",
+        "rank": 133,
+        "type": "movie"
+      },
+      {
+        "id": "tt7093904",
+        "name": "Dragonkeeper",
+        "year": "2024",
+        "rank": 134,
+        "type": "movie"
+      },
+      {
+        "id": "tt4428398",
+        "name": "Paws of Fury: The Legend of Hank",
+        "year": "2022",
+        "rank": 135,
+        "type": "movie"
+      },
+      {
+        "id": "tt13176330",
+        "name": "Hitpig!",
+        "year": "2024",
+        "rank": 136,
+        "type": "movie"
+      },
+      {
+        "id": "tt33088418",
+        "name": "Incredibles 3",
+        "year": "2028",
+        "rank": 137,
+        "type": "movie"
+      },
+      {
+        "id": "tt21197740",
+        "name": "Batman and Superman: Battle of the Super Sons",
+        "year": "2022",
+        "rank": 138,
+        "type": "movie"
+      },
+      {
+        "id": "tt43596156",
+        "name": "A Proud Family Wizmas",
+        "year": "2026",
+        "rank": 139,
+        "type": "movie"
+      },
+      {
+        "id": "tt43140642",
+        "name": "The Simpsons: Simpsley",
+        "year": "2026",
+        "rank": 140,
+        "type": "movie"
+      },
+      {
+        "id": "tt9572006",
+        "name": "My Sweet Monster",
+        "year": "2021",
+        "rank": 141,
+        "type": "movie"
+      },
+      {
+        "id": "tt45922240",
+        "name": "Barbie in the Nutcracker",
+        "year": "2026",
+        "rank": 142,
+        "type": "movie"
+      },
+      {
+        "id": "tt28863512",
+        "name": "The Bad Guys: A Very Bad Holiday",
+        "year": "2023",
+        "rank": 143,
+        "type": "movie"
+      },
+      {
+        "id": "tt33999453",
+        "name": "Sing: Thriller",
+        "year": "2024",
+        "rank": 144,
+        "type": "movie"
+      },
+      {
+        "id": "tt15553258",
+        "name": "Snoopy Presents: For Auld Lang Syne",
+        "year": "2021",
+        "rank": 145,
+        "type": "movie"
+      },
+      {
+        "id": "tt15352542",
+        "name": "The Day the Earth Blew Up: A Looney Tunes Movie",
+        "year": "2024",
+        "rank": 146,
+        "type": "movie"
+      },
+      {
+        "id": "tt29313285",
+        "name": "Little Amélie or the Character of Rain",
+        "year": "2025",
+        "rank": 147,
+        "type": "movie"
+      },
+      {
+        "id": "tt23546646",
+        "name": "The Boss Baby: Christmas Bonus",
+        "year": "2022",
+        "rank": 148,
+        "type": "movie"
+      },
+      {
+        "id": "tt10101702",
+        "name": "My Little Pony: A New Generation",
+        "year": "2021",
+        "rank": 149,
+        "type": "movie"
+      },
+      {
+        "id": "tt7014378",
+        "name": "The Summit of the Gods",
+        "year": "2021",
+        "rank": 150,
+        "type": "movie"
+      }
+    ]
+  },
+  {
+    "name": "Christmas",
+    "type": "movie",
+    "items": [
+      {
+        "id": "tt0099785",
+        "name": "Home Alone",
+        "year": "1990",
+        "rank": 1,
+        "type": "movie"
+      },
+      {
+        "id": "tt0104431",
+        "name": "Home Alone 2: Lost in New York",
+        "year": "1992",
+        "rank": 2,
+        "type": "movie"
+      },
+      {
+        "id": "tt0097958",
+        "name": "National Lampoon's Christmas Vacation",
+        "year": "1989",
+        "rank": 3,
+        "type": "movie"
+      },
+      {
+        "id": "tt0170016",
+        "name": "How the Grinch Stole Christmas",
+        "year": "2000",
+        "rank": 4,
+        "type": "movie"
+      },
+      {
+        "id": "tt0319343",
+        "name": "Elf",
+        "year": "2003",
+        "rank": 5,
+        "type": "movie"
+      },
+      {
+        "id": "tt0085334",
+        "name": "A Christmas Story",
+        "year": "1983",
+        "rank": 6,
+        "type": "movie"
+      },
+      {
+        "id": "tt0060345",
+        "name": "How the Grinch Stole Christmas!",
+        "year": "1966",
+        "rank": 7,
+        "type": "movie"
+      },
+      {
+        "id": "tt2709692",
+        "name": "The Grinch",
+        "year": "2018",
+        "rank": 8,
+        "type": "movie"
+      },
+      {
+        "id": "tt0058536",
+        "name": "Rudolph the Red-Nosed Reindeer",
+        "year": "1964",
+        "rank": 9,
+        "type": "movie"
+      },
+      {
+        "id": "tt0111070",
+        "name": "The Santa Clause",
+        "year": "1994",
+        "rank": 10,
+        "type": "movie"
+      },
+      {
+        "id": "tt0304669",
+        "name": "The Santa Clause 2",
+        "year": "2002",
+        "rank": 11,
+        "type": "movie"
+      },
+      {
+        "id": "tt0452681",
+        "name": "The Santa Clause 3: The Escape Clause",
+        "year": "2006",
+        "rank": 12,
+        "type": "movie"
+      },
+      {
+        "id": "tt0064349",
+        "name": "Frosty the Snowman",
+        "year": "1969",
+        "rank": 13,
+        "type": "movie"
+      },
+      {
+        "id": "tt0134661",
+        "name": "Frosty's Winter Wonderland",
+        "year": "1976",
+        "rank": 14,
+        "type": "movie"
+      },
+      {
+        "id": "tt0106973",
+        "name": "Frosty Returns",
+        "year": "1993",
+        "rank": 15,
+        "type": "movie"
+      },
+      {
+        "id": "tt0059026",
+        "name": "A Charlie Brown Christmas",
+        "year": "1965",
+        "rank": 16,
+        "type": "movie"
+      },
+      {
+        "id": "tt0302596",
+        "name": "A Garfield Christmas",
+        "year": "1987",
+        "rank": 17,
+        "type": "movie"
+      },
+      {
+        "id": "tt1146433",
+        "name": "A Chipmunk Christmas",
+        "year": "1981",
+        "rank": 18,
+        "type": "movie"
+      },
+      {
+        "id": "tt0338348",
+        "name": "The Polar Express",
+        "year": "2004",
+        "rank": 19,
+        "type": "movie"
+      },
+      {
+        "id": "tt0038650",
+        "name": "It's a Wonderful Life",
+        "year": "1946",
+        "rank": 20,
+        "type": "movie"
+      },
+      {
+        "id": "tt0116705",
+        "name": "Jingle All the Way",
+        "year": "1996",
+        "rank": 21,
+        "type": "movie"
+      },
+      {
+        "id": "tt0107688",
+        "name": "The Nightmare Before Christmas",
+        "year": "1993",
+        "rank": 22,
+        "type": "movie"
+      },
+      {
+        "id": "tt0066327",
+        "name": "Santa Claus Is Comin' to Town",
+        "year": "1970",
+        "rank": 23,
+        "type": "movie"
+      },
+      {
+        "id": "tt0072424",
+        "name": "The Year Without a Santa Claus",
+        "year": "1974",
+        "rank": 24,
+        "type": "movie"
+      },
+      {
+        "id": "tt14948432",
+        "name": "Red One",
+        "year": "2024",
+        "rank": 25,
+        "type": "movie"
+      },
+      {
+        "id": "tt0111477",
+        "name": "Trapped in Paradise",
+        "year": "1994",
+        "rank": 26,
+        "type": "movie"
+      },
+      {
+        "id": "tt0141109",
+        "name": "Jack Frost",
+        "year": "1998",
+        "rank": 27,
+        "type": "movie"
+      },
+      {
+        "id": "tt0208654",
+        "name": "'Twas the Night Before Christmas",
+        "year": "1974",
+        "rank": 28,
+        "type": "movie"
+      },
+      {
+        "id": "tt0104940",
+        "name": "The Muppet Christmas Carol",
+        "year": "1992",
+        "rank": 29,
+        "type": "movie"
+      },
+      {
+        "id": "tt1430607",
+        "name": "Arthur Christmas",
+        "year": "2011",
+        "rank": 30,
+        "type": "movie"
+      },
+      {
+        "id": "tt0110527",
+        "name": "Miracle on 34th Street",
+        "year": "1994",
+        "rank": 31,
+        "type": "movie"
+      },
+      {
+        "id": "tt0098115",
+        "name": "Prancer",
+        "year": "1989",
+        "rank": 32,
+        "type": "movie"
+      },
+      {
+        "id": "tt2990140",
+        "name": "The Christmas Chronicles",
+        "year": "2018",
+        "rank": 33,
+        "type": "movie"
+      },
+      {
+        "id": "tt11057644",
+        "name": "The Christmas Chronicles: Part Two",
+        "year": "2020",
+        "rank": 34,
+        "type": "movie"
+      },
+      {
+        "id": "tt0095107",
+        "name": "Ernest Saves Christmas",
+        "year": "1988",
+        "rank": 35,
+        "type": "movie"
+      },
+      {
+        "id": "tt4729430",
+        "name": "Klaus",
+        "year": "2019",
+        "rank": 36,
+        "type": "movie"
+      },
+      {
+        "id": "tt0085936",
+        "name": "Mickey's Christmas Carol",
+        "year": "1983",
+        "rank": 37,
+        "type": "movie"
+      },
+      {
+        "id": "tt1067106",
+        "name": "A Christmas Carol",
+        "year": "2009",
+        "rank": 38,
+        "type": "movie"
+      },
+      {
+        "id": "tt0096061",
+        "name": "Scrooged",
+        "year": "1988",
+        "rank": 39,
+        "type": "movie"
+      },
+      {
+        "id": "tt0790604",
+        "name": "Deck the Halls",
+        "year": "2006",
+        "rank": 40,
+        "type": "movie"
+      },
+      {
+        "id": "tt0388419",
+        "name": "Christmas with the Kranks",
+        "year": "2004",
+        "rank": 41,
+        "type": "movie"
+      },
+      {
+        "id": "tt0486583",
+        "name": "Fred Claus",
+        "year": "2007",
+        "rank": 42,
+        "type": "movie"
+      },
+      {
+        "id": "tt0123179",
+        "name": "Mister Magoo's Christmas Carol",
+        "year": "1962",
+        "rank": 43,
+        "type": "movie"
+      },
+      {
+        "id": "tt0897387",
+        "name": "Shrek the Halls",
+        "year": "2007",
+        "rank": 44,
+        "type": "movie"
+      },
+      {
+        "id": "tt0251282",
+        "name": "A Muppet Family Christmas",
+        "year": "1987",
+        "rank": 45,
+        "type": "movie"
+      },
+      {
+        "id": "tt0075988",
+        "name": "Emmet Otter's Jug-Band Christmas",
+        "year": "1977",
+        "rank": 46,
+        "type": "movie"
+      },
+      {
+        "id": "tt0099263",
+        "name": "The Christmas Toy",
+        "year": "1986",
+        "rank": 47,
+        "type": "movie"
+      },
+      {
+        "id": "tt0089961",
+        "name": "Santa Claus: The Movie",
+        "year": "1985",
+        "rank": 48,
+        "type": "movie"
+      },
+      {
+        "id": "tt0047673",
+        "name": "White Christmas",
+        "year": "1954",
+        "rank": 49,
+        "type": "movie"
+      },
+      {
+        "id": "tt0101301",
+        "name": "All I Want For Christmas",
+        "year": "1991",
+        "rank": 50,
+        "type": "movie"
+      },
+      {
+        "id": "tt0330768",
+        "name": "A Pink Christmas",
+        "year": "1978",
+        "rank": 51,
+        "type": "movie"
+      },
+      {
+        "id": "tt0238414",
+        "name": "Mickey's Once Upon a Christmas",
+        "year": "1999",
+        "rank": 52,
+        "type": "movie"
+      },
+      {
+        "id": "tt0220159",
+        "name": "Winnie the Pooh & Christmas Too",
+        "year": "1991",
+        "rank": 53,
+        "type": "movie"
+      },
+      {
+        "id": "tt0424279",
+        "name": "Mickey's Twice Upon a Christmas",
+        "year": "2004",
+        "rank": 54,
+        "type": "movie"
+      },
+      {
+        "id": "tt0193163",
+        "name": "A Flintstone Christmas",
+        "year": "1977",
+        "rank": 55,
+        "type": "movie"
+      },
+      {
+        "id": "tt1474311",
+        "name": "Prep & Landing",
+        "year": "2009",
+        "rank": 56,
+        "type": "movie"
+      },
+      {
+        "id": "tt2069885",
+        "name": "Prep & Landing: Naughty vs. Nice",
+        "year": "2011",
+        "rank": 57,
+        "type": "movie"
+      },
+      {
+        "id": "tt0199161",
+        "name": "Yogi's First Christmas",
+        "year": "1980",
+        "rank": 58,
+        "type": "movie"
+      },
+      {
+        "id": "tt5097410",
+        "name": "Noelle",
+        "year": "2019",
+        "rank": 59,
+        "type": "movie"
+      },
+      {
+        "id": "tt7736496",
+        "name": "Jingle Jangle: A Christmas Journey",
+        "year": "2020",
+        "rank": 60,
+        "type": "movie"
+      },
+      {
+        "id": "tt0155753",
+        "name": "I'll Be Home for Christmas",
+        "year": "1998",
+        "rank": 61,
+        "type": "movie"
+      },
+      {
+        "id": "tt0079828",
+        "name": "Rudolph and Frosty's Christmas in July",
+        "year": "1979",
+        "rank": 62,
+        "type": "movie"
+      },
+      {
+        "id": "tt0063230",
+        "name": "The Little Drummer Boy",
+        "year": "1968",
+        "rank": 63,
+        "type": "movie"
+      },
+      {
+        "id": "tt11540284",
+        "name": "8-Bit Christmas",
+        "year": "2021",
+        "rank": 64,
+        "type": "movie"
+      },
+      {
+        "id": "tt10187208",
+        "name": "A Boy Called Christmas",
+        "year": "2021",
+        "rank": 65,
+        "type": "movie"
+      },
+      {
+        "id": "tt14855468",
+        "name": "That Christmas",
+        "year": "2024",
+        "rank": 66,
+        "type": "movie"
+      },
+      {
+        "id": "tt2347285",
+        "name": "The Best Christmas Pageant Ever",
+        "year": "2024",
+        "rank": 67,
+        "type": "movie"
+      },
+      {
+        "id": "tt0089731",
+        "name": "One Magic Christmas",
+        "year": "1985",
+        "rank": 68,
+        "type": "movie"
+      },
+      {
+        "id": "tt5452780",
+        "name": "Olaf's Frozen Adventure",
+        "year": "2017",
+        "rank": 69,
+        "type": "movie"
+      },
+      {
+        "id": "tt2100546",
+        "name": "Ice Age: A Mammoth Christmas",
+        "year": "2011",
+        "rank": 70,
+        "type": "movie"
+      },
+      {
+        "id": "tt1702433",
+        "name": "Kung Fu Panda Holiday",
+        "year": "2010",
+        "rank": 71,
+        "type": "movie"
+      },
+      {
+        "id": "tt1526300",
+        "name": "Merry Madagascar",
+        "year": "2009",
+        "rank": 72,
+        "type": "movie"
+      },
+      {
+        "id": "tt0084701",
+        "name": "The Snowman",
+        "year": "1982",
+        "rank": 73,
+        "type": "movie"
+      },
+      {
+        "id": "tt0227173",
+        "name": "Olive, the Other Reindeer",
+        "year": "1999",
+        "rank": 74,
+        "type": "movie"
+      },
+      {
+        "id": "tt0488147",
+        "name": "The Legend of Frosty the Snowman",
+        "year": "2005",
+        "rank": 75,
+        "type": "movie"
+      },
+      {
+        "id": "tt4587656",
+        "name": "The Star",
+        "year": "2017",
+        "rank": 76,
+        "type": "movie"
+      },
+      {
+        "id": "tt5523010",
+        "name": "The Nutcracker and the Four Realms",
+        "year": "2018",
+        "rank": 77,
+        "type": "movie"
+      },
+      {
+        "id": "tt13623136",
+        "name": "The Guardians of the Galaxy Holiday Special",
+        "year": "2022",
+        "rank": 78,
+        "type": "movie"
+      }
+    ]
+  },
+  {
+    "name": "Halloween",
+    "type": "movie",
+    "items": [
+      {
+        "id": "tt0107120",
+        "name": "Hocus Pocus",
+        "year": "1993",
+        "rank": 1,
+        "type": "movie"
+      },
+      {
+        "id": "tt11909878",
+        "name": "Hocus Pocus 2",
+        "year": "2022",
+        "rank": 2,
+        "type": "movie"
+      },
+      {
+        "id": "tt0087332",
+        "name": "Ghostbusters",
+        "year": "1984",
+        "rank": 3,
+        "type": "movie"
+      },
+      {
+        "id": "tt0097428",
+        "name": "Ghostbusters II",
+        "year": "1989",
+        "rank": 4,
+        "type": "movie"
+      },
+      {
+        "id": "tt4513678",
+        "name": "Ghostbusters: Afterlife",
+        "year": "2021",
+        "rank": 5,
+        "type": "movie"
+      },
+      {
+        "id": "tt21235248",
+        "name": "Ghostbusters: Frozen Empire",
+        "year": "2024",
+        "rank": 6,
+        "type": "movie"
+      },
+      {
+        "id": "tt0837562",
+        "name": "Hotel Transylvania",
+        "year": "2012",
+        "rank": 7,
+        "type": "movie"
+      },
+      {
+        "id": "tt2510894",
+        "name": "Hotel Transylvania 2",
+        "year": "2015",
+        "rank": 8,
+        "type": "movie"
+      },
+      {
+        "id": "tt5220122",
+        "name": "Hotel Transylvania 3: Summer Vacation",
+        "year": "2018",
+        "rank": 9,
+        "type": "movie"
+      },
+      {
+        "id": "tt9848626",
+        "name": "Hotel Transylvania: Transformania",
+        "year": "2022",
+        "rank": 10,
+        "type": "movie"
+      },
+      {
+        "id": "tt0101272",
+        "name": "The Addams Family",
+        "year": "1991",
+        "rank": 11,
+        "type": "movie"
+      },
+      {
+        "id": "tt0106220",
+        "name": "Addams Family Values",
+        "year": "1993",
+        "rank": 12,
+        "type": "movie"
+      },
+      {
+        "id": "tt0107688",
+        "name": "The Nightmare Before Christmas",
+        "year": "1993",
+        "rank": 13,
+        "type": "movie"
+      },
+      {
+        "id": "tt0094721",
+        "name": "Beetlejuice",
+        "year": "1988",
+        "rank": 14,
+        "type": "movie"
+      },
+      {
+        "id": "tt2049403",
+        "name": "Beetlejuice Beetlejuice",
+        "year": "2024",
+        "rank": 15,
+        "type": "movie"
+      },
+      {
+        "id": "tt0112642",
+        "name": "Casper",
+        "year": "1995",
+        "rank": 16,
+        "type": "movie"
+      },
+      {
+        "id": "tt0140883",
+        "name": "Casper Meets Wendy",
+        "year": "1998",
+        "rank": 17,
+        "type": "movie"
+      },
+      {
+        "id": "tt0060550",
+        "name": "It's the Great Pumpkin, Charlie Brown",
+        "year": "1966",
+        "rank": 18,
+        "type": "movie"
+      },
+      {
+        "id": "tt0279830",
+        "name": "Garfield's Halloween Adventure",
+        "year": "1985",
+        "rank": 19,
+        "type": "movie"
+      },
+      {
+        "id": "tt0207957",
+        "name": "Alvin and the Chipmunks Meet Frankenstein",
+        "year": "2001",
+        "rank": 20,
+        "type": "movie"
+      },
+      {
+        "id": "tt0252227",
+        "name": "Alvin and the Chipmunks Meet the Wolfman",
+        "year": "2000",
+        "rank": 21,
+        "type": "movie"
+      },
+      {
+        "id": "tt0189071",
+        "name": "Scooby-Doo and the Ghoul School",
+        "year": "1988",
+        "rank": 22,
+        "type": "movie"
+      },
+      {
+        "id": "tt0166792",
+        "name": "Scooby-Doo on Zombie Island",
+        "year": "1998",
+        "rank": 23,
+        "type": "movie"
+      },
+      {
+        "id": "tt0196931",
+        "name": "Scooby-Doo! and the Witch's Ghost",
+        "year": "1999",
+        "rank": 24,
+        "type": "movie"
+      },
+      {
+        "id": "tt0267913",
+        "name": "Scooby-Doo",
+        "year": "2002",
+        "rank": 25,
+        "type": "movie"
+      },
+      {
+        "id": "tt0331632",
+        "name": "Scooby-Doo 2: Monsters Unleashed",
+        "year": "2004",
+        "rank": 26,
+        "type": "movie"
+      },
+      {
+        "id": "tt0327597",
+        "name": "Coraline",
+        "year": "2009",
+        "rank": 27,
+        "type": "movie"
+      },
+      {
+        "id": "tt0385880",
+        "name": "Monster House",
+        "year": "2006",
+        "rank": 28,
+        "type": "movie"
+      },
+      {
+        "id": "tt1623288",
+        "name": "ParaNorman",
+        "year": "2012",
+        "rank": 29,
+        "type": "movie"
+      },
+      {
+        "id": "tt0121164",
+        "name": "Corpse Bride",
+        "year": "2005",
+        "rank": 30,
+        "type": "movie"
+      },
+      {
+        "id": "tt1142977",
+        "name": "Frankenweenie",
+        "year": "2012",
+        "rank": 31,
+        "type": "movie"
+      },
+      {
+        "id": "tt0101821",
+        "name": "Ernest Scared Stupid",
+        "year": "1991",
+        "rank": 32,
+        "type": "movie"
+      },
+      {
+        "id": "tt0173886",
+        "name": "Halloweentown",
+        "year": "1998",
+        "rank": 33,
+        "type": "movie"
+      },
+      {
+        "id": "tt0274761",
+        "name": "Halloweentown II: Kalabar's Revenge",
+        "year": "2001",
+        "rank": 34,
+        "type": "movie"
+      },
+      {
+        "id": "tt0414078",
+        "name": "Halloweentown High",
+        "year": "2004",
+        "rank": 35,
+        "type": "movie"
+      },
+      {
+        "id": "tt0816520",
+        "name": "Return to Halloweentown",
+        "year": "2006",
+        "rank": 36,
+        "type": "movie"
+      },
+      {
+        "id": "tt0338094",
+        "name": "The Haunted Mansion",
+        "year": "2003",
+        "rank": 37,
+        "type": "movie"
+      },
+      {
+        "id": "tt1695843",
+        "name": "Haunted Mansion",
+        "year": "2023",
+        "rank": 38,
+        "type": "movie"
+      },
+      {
+        "id": "tt1051904",
+        "name": "Goosebumps",
+        "year": "2015",
+        "rank": 39,
+        "type": "movie"
+      },
+      {
+        "id": "tt5664636",
+        "name": "Goosebumps 2: Haunted Halloween",
+        "year": "2018",
+        "rank": 40,
+        "type": "movie"
+      },
+      {
+        "id": "tt0100944",
+        "name": "The Witches",
+        "year": "1990",
+        "rank": 41,
+        "type": "movie"
+      },
+      {
+        "id": "tt0805647",
+        "name": "Roald Dahl's The Witches",
+        "year": "2020",
+        "rank": 42,
+        "type": "movie"
+      },
+      {
+        "id": "tt14602326",
+        "name": "Muppets Haunted Mansion",
+        "year": "2021",
+        "rank": 43,
+        "type": "movie"
+      },
+      {
+        "id": "tt2119543",
+        "name": "The House with a Clock in Its Walls",
+        "year": "2018",
+        "rank": 44,
+        "type": "movie"
+      },
+      {
+        "id": "tt0192255",
+        "name": "The Little Vampire",
+        "year": "2000",
+        "rank": 45,
+        "type": "movie"
+      },
+      {
+        "id": "tt0097758",
+        "name": "Little Monsters",
+        "year": "1989",
+        "rank": 46,
+        "type": "movie"
+      },
+      {
+        "id": "tt0093560",
+        "name": "The Monster Squad",
+        "year": "1987",
+        "rank": 47,
+        "type": "movie"
+      },
+      {
+        "id": "tt0312004",
+        "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "year": "2005",
+        "rank": 48,
+        "type": "movie"
+      },
+      {
+        "id": "tt0106763",
+        "name": "Double, Double, Toil and Trouble",
+        "year": "1993",
+        "rank": 49,
+        "type": "movie"
+      },
+      {
+        "id": "tt0208101",
+        "name": "Don't Look Under the Bed",
+        "year": "1999",
+        "rank": 50,
+        "type": "movie"
+      },
+      {
+        "id": "tt2446040",
+        "name": "Toy Story of Terror!",
+        "year": "2013",
+        "rank": 51,
+        "type": "movie"
+      },
+      {
+        "id": "tt10521144",
+        "name": "Nightbooks",
+        "year": "2021",
+        "rank": 52,
+        "type": "movie"
+      },
+      {
+        "id": "tt2380307",
+        "name": "Coco",
+        "year": "2017",
+        "rank": 53,
+        "type": "movie"
+      },
+      {
+        "id": "tt2262227",
+        "name": "The Book of Life",
+        "year": "2014",
+        "rank": 54,
+        "type": "movie"
+      },
+      {
+        "id": "tt0191173",
+        "name": "The Halloween Tree",
+        "year": "1993",
+        "rank": 55,
+        "type": "movie"
+      },
+      {
+        "id": "tt0041094",
+        "name": "The Adventures of Ichabod and Mr. Toad",
+        "year": "1949",
+        "rank": 56,
+        "type": "movie"
+      },
+      {
+        "id": "tt0303806",
+        "name": "Bugs Bunny's Howl-oween Special",
+        "year": "1977",
+        "rank": 57,
+        "type": "movie"
+      },
+      {
+        "id": "tt0193166",
+        "name": "The Flintstones Meet Rockula and Frankenstone",
+        "year": "1979",
+        "rank": 58,
+        "type": "movie"
+      },
+      {
+        "id": "tt0078500",
+        "name": "Witch's Night Out",
+        "year": "1978",
+        "rank": 59,
+        "type": "movie"
+      },
+      {
+        "id": "tt0092239",
+        "name": "The Worst Witch",
+        "year": "1986",
+        "rank": 60,
+        "type": "movie"
+      },
+      {
+        "id": "tt0128801",
+        "name": "Under Wraps",
+        "year": "1997",
+        "rank": 61,
+        "type": "movie"
+      },
+      {
+        "id": "tt0250593",
+        "name": "Mom's Got a Date with a Vampire",
+        "year": "2000",
+        "rank": 62,
+        "type": "movie"
+      },
+      {
+        "id": "tt0313634",
+        "name": "The Scream Team",
+        "year": "2002",
+        "rank": 63,
+        "type": "movie"
+      },
+      {
+        "id": "tt1725156",
+        "name": "Scared Shrekless",
+        "year": "2010",
+        "rank": 64,
+        "type": "movie"
+      },
+      {
+        "id": "tt4844150",
+        "name": "A Babysitter's Guide to Monster Hunting",
+        "year": "2020",
+        "rank": 65,
+        "type": "movie"
+      }
+    ]
+  }
+]
