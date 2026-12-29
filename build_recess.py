@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Build an isolated Saturday Recess TEST addon; inputs remain immutable."""
 import csv,json,os,re,time,random,math,hashlib,datetime,unicodedata,urllib.parse,urllib.request,urllib.error
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from functools import lru_cache
 BASE=Path(__file__).resolve().parent
 OUT=BASE/'build'; DATA=BASE/'data'
-TODAY=datetime.date.today()
+TODAY=datetime.datetime.now(ZoneInfo('America/New_York')).date()
 ORDER=['Classic Animated Movies','Modern Animated Movies','Family Favorites','Newer Animated Movies','Daily Shuffle','Saturday Cartoons','Superhero Cartoons','Live-Action Shows','Christmas','Halloween','PreSchool Shows']
 SERIES={'Saturday Cartoons','Superhero Cartoons','Live-Action Shows','PreSchool Shows'}
 MOVIES=set(ORDER)-SERIES
@@ -36,7 +37,7 @@ def name(m,kind):return m.get('title' if kind=='movie' else 'name','') or ''
 def same(row,m,kind):
     title=norm(row['name']); year=str(row.get('year',''))[:4]; actual=dateof(m,kind)[:4]
     names={norm(name(m,kind)),norm(m.get('original_title' if kind=='movie' else 'original_name',''))}
-    return title in names and (not year or not actual or abs(int(year)-int(actual))<=1)
+    return title in names and (not year.isdigit() or not actual.isdigit() or abs(int(year)-int(actual))<=1)
 def blocked(row,m=None):
     return row.get('id') in BLOCK_IMDB or norm(row.get('name',''))=='turningred' or (m or {}).get('id') in BLOCK_TMDB
 @lru_cache(maxsize=None)
@@ -48,19 +49,20 @@ def detail(kind,mid):return api(('movie' if kind=='movie' else 'tv')+'/'+str(mid
 def resolve(row):
     kind=row['type']; id=row.get('id',''); m=None
     if blocked(row):return None,'explicit exclusion'
+    supplied=id
     if imdb(id):
         matches=find(id,kind)
         exact=[x for x in matches if same(row,x,kind)]
         if len(exact)==1:m=exact[0]
         elif len(matches)==1 and norm(name(matches[0],kind))==norm(row['name']):m=matches[0]
         elif len(matches)==1 and row.get('status','').startswith(('existing','live')) and dateof(matches[0],kind)[:4]==row['year']:
-            # Preserve existing identifier only when release year agrees; record alias for review.
+            # Existing supplied IMDb identity matches type and year. Retain its original display title.
             m=matches[0]
-        else:return None,'IMDb identity/type mismatch or not found'
-    else:
-        mid=row.get('tmdb_id','')
+    if m is None:
+        mid=str(row.get('tmdb_id','') or '')
         if not mid and str(id).startswith('tmdb:'):mid=str(id).split(':')[-1]
-        if str(mid).isdigit():
+        mid=re.sub(r'\.0+$','',mid)
+        if mid.isdigit():
             d=detail(kind,mid)
             if d and same(row,d,kind):m=d
         if m is None:
@@ -76,10 +78,10 @@ def resolve(row):
     if dt and dt>TODAY.isoformat():return None,'future release'
     if m.get('adult'):return None,'adult metadata'
     poster=m.get('poster_path')
-    meta={'id':id,'type':kind,'name':name(m,kind) or row['name'],'poster':('https://image.tmdb.org/t/p/w500'+poster if poster else 'https://images.metahub.space/poster/medium/'+id+'/img'),'posterShape':'poster','releaseInfo':dt[:4] or row['year'],'description':m.get('overview','')}
+    meta={'id':id,'type':kind,'name':row['name'] or name(m,kind),'poster':('https://image.tmdb.org/t/p/w500'+poster if poster else 'https://images.metahub.space/poster/medium/'+id+'/img'),'posterShape':'poster','releaseInfo':dt[:4] or row['year'],'description':m.get('overview','')}
     if m.get('backdrop_path'):meta['background']='https://image.tmdb.org/t/p/w1280'+m['backdrop_path']
     if m.get('vote_average'):meta['imdbRating']=None;meta.pop('imdbRating',None) # TMDB scores must not be labeled IMDb
-    return {'meta':meta,'tmdb_id':m['id'],'genres':m.get('genre_ids') or [x['id'] for x in m.get('genres',[])],'score':m.get('vote_average',0),'votes':m.get('vote_count',0),'release_date':dt,'alias':name(m,kind)!=row['name']},None
+    return {'meta':meta,'tmdb_id':m['id'],'genres':m.get('genre_ids') or [x['id'] for x in m.get('genres',[])],'score':m.get('vote_average',0),'votes':m.get('vote_count',0),'release_date':dt,'alias':name(m,kind)!=row['name'],'canonical_name':name(m,kind),'old_id':supplied if supplied!=id else None,'popularity':m.get('popularity',0)},None
 def load():
     rows={x:[] for x in ORDER}
     for filename in ('movies.csv','tv.csv'):
@@ -95,12 +97,15 @@ def load():
     assert sum(len(rows[c]) for c in ORDER[:3])==596
     assert sum(len(rows[c]) for c in SERIES)==488
     return rows
+def preschool_movie(x):
+    n=norm(x['meta']['name'])
+    return any(n.startswith(p) for p in ('cocomelon','babyshark','baby einstein'.replace(' ',''),'bluesclues','bluesbigcityadventure','peppapig','pawpatrol','sesamestreet','dora the explorer'.replace(' ',''),'littlebabybum','superwhy','wordparty','teletubbies','barney','danieltiger','thomasandfriends','thomasthetankengine','mickeymouseclubhouse','numberblocks','alphablocks','thewiggles','bobthebuilder','tayo','pororo','pinkfong','octonauts','pocoyo'))
 def weighted_pick(pool,n,rng,used):
     # Rank-weighted without replacement, favor top fifth but retain variety.
     ranked=[]
     for i,x in enumerate(pool):
         id=x['meta']['id']
-        if id in used:continue
+        if id in used or preschool_movie(x):continue
         weight=5 if i<math.ceil(len(pool)*.2) else 1.0
         ranked.append((rng.random()**(1/weight),x))
     chosen=[]
@@ -118,7 +123,7 @@ def shuffle(catalogs):
     halloween={x['meta']['id'] for x in catalogs['Halloween']}
     seasonal=christmas|halloween
     quotas={'Christmas':10 if TODAY.month==12 else 5,'Halloween':10 if TODAY.month==10 else 5}
-    for c,n in quotas.items():result+=weighted_pick(catalogs[c],n,rng,used)
+    for c,n in quotas.items():result+=weighted_pick([x for x in catalogs[c] if (c!='Halloween' or x['meta']['id'] not in christmas) and (c!='Christmas' or x['meta']['id'] not in halloween)],n,rng,used)
     for c,n in [('Classic Animated Movies',55),('Modern Animated Movies',60),('Family Favorites',55),('Newer Animated Movies',20)]:
         result+=weighted_pick([x for x in catalogs[c] if x['meta']['id'] not in seasonal],n,rng,used)
     pool=[x for c in ORDER[:4] for x in catalogs[c] if x['meta']['id'] not in seasonal]
@@ -157,7 +162,8 @@ def main():
             if x is None:audit.append({'catalog':cat,**r,'reason':why});continue
             id=x['meta']['id']
             if id in seen[cat]:audit.append({'catalog':cat,**r,'reason':'duplicate resolved ID'});continue
-            if x['alias']:audit.append({'catalog':cat,**r,'reason':'canonical title differs','resolved_name':x['meta']['name']})
+            if x['alias']:audit.append({'catalog':cat,**r,'reason':'canonical title differs','resolved_name':x['canonical_name']})
+            if x.get('old_id'):audit.append({'catalog':cat,**r,'reason':'identity remapped after exact title/year match','resolved_id':id})
             if cat=='Newer Animated Movies':
                 if 16 not in x['genres']:audit.append({'catalog':cat,**r,'reason':'not verified animation'});continue
                 # Existing row stays in observed order, but recent releases require streaming availability.
@@ -169,8 +175,18 @@ def main():
     for x in additions:
         if x['meta']['id'] not in seen['Newer Animated Movies']:
             catalogs['Newer Animated Movies'].append(x);seen['Newer Animated Movies'].add(x['meta']['id'])
+    # Deterministic recency/recognition ranking, not a shuffle. Preserve older seeds for now.
+    def newer_score(x):
+        try: age=max(0,(TODAY-datetime.date.fromisoformat(x['release_date'])).days)
+        except ValueError: age=3650
+        return (3.5*math.exp(-age/730)+0.55*math.log1p(x['votes'])+0.2*x['score']+0.18*math.log1p(x['popularity']),x['release_date'],x['meta']['id'])
+    catalogs['Newer Animated Movies'].sort(key=newer_score,reverse=True)
     catalogs['Daily Shuffle']=shuffle(catalogs)
     assert len(catalogs['Daily Shuffle'])==200,'insufficient shuffle pool'
+    assert not any(preschool_movie(x) for x in catalogs['Daily Shuffle'])
+    for c in ('Christmas','Halloween'):
+        seasonal={x['meta']['id'] for x in catalogs[c]}
+        assert sum(x['meta']['id'] in seasonal for x in catalogs['Daily Shuffle']) <= (10 if (c=='Christmas' and TODAY.month==12) or (c=='Halloween' and TODAY.month==10) else 5)
     for cat,rs in catalogs.items():
         ids=[x['meta']['id'] for x in rs]
         assert len(ids)==len(set(ids))
@@ -191,7 +207,7 @@ def main():
         dump(dest.parent/(catalog_id+'.json'),{'metas':metas[:100]})
         for skip in range(0,len(metas)+100,100):dump(dest/('skip='+str(skip)+'.json'),{'metas':metas[skip:skip+100]})
         dump(OUT/'review'/ (catalog_id+'.json'),{'metas':metas})
-    dump(root/'manifest.json',{'id':'com.kevin.saturdayrecess.test','version':'1.0.0','name':'Saturday Recess TEST','description':'Reviewed family movie and television catalogs','types':['movie','series'],'resources':['catalog'],'catalogs':entries,'idPrefixes':['tt']})
-    report={'date':TODAY.isoformat(),'input_counts':{k:len(v) for k,v in rows.items()},'output_counts':{k:len(v) for k,v in catalogs.items()},'audit_reasons':dict(Counter(x['reason'] for x in audit)),'discovery_count':len(additions),'notes':['Test build only. Existing ranking order retained among resolved items. Unresolved items are held, not removed from source.','Automatic long-term curated admission remains review-only; initial discovery is restricted to recent animation.','No IMDb ratings synthesized from TMDB scores.']}
+    dump(root/'manifest.json',{'id':'com.kevin.saturdayrecess.test','version':'1.0.1','name':'Saturday Recess TEST','description':'Reviewed family movie and television catalogs','types':['movie','series'],'resources':['catalog'],'catalogs':entries,'idPrefixes':['tt']})
+    report={'date':TODAY.isoformat(),'input_counts':{k:len(v) for k,v in rows.items()},'output_counts':{k:len(v) for k,v in catalogs.items()},'audit_reasons':dict(Counter(x['reason'] for x in audit)),'discovery_count':len(additions),'notes':['Test build only. Curated ranking order retained among resolved items; Newer Animated uses deterministic recency and recognition. Unresolved items are held, not removed from source.','Automatic long-term curated admission remains review-only; initial discovery is restricted to recent animation.','No IMDb ratings synthesized from TMDB scores.']}
     dump(OUT/'audit.json',audit);dump(OUT/'report.json',report);print(json.dumps(report,indent=2))
 if __name__=='__main__':main()
