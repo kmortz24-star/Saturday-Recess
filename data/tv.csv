@@ -1,0 +1,489 @@
+index,category,draft_rank,original_rank,title,year,imdb_id,tmdb_id,status,source
+0,Saturday Cartoons,1,1.0,SpongeBob SquarePants,1999,tt0206512,,existing protected,live export
+1,Saturday Cartoons,2,2.0,The Simpsons,1989,tt0096697,,existing protected,live export
+2,Saturday Cartoons,3,3.0,The Fairly OddParents,2001,tt0235918,,existing protected,live export
+3,Saturday Cartoons,4,4.0,Phineas and Ferb,2007,tt0852863,,existing protected,live export
+4,Saturday Cartoons,5,5.0,"Scooby-Doo, Where Are You!",1969,tt0063950,,existing protected,live export
+5,Saturday Cartoons,6,6.0,Hey Arnold!,1996,tt0115200,,existing protected,live export
+6,Saturday Cartoons,7,7.0,The Flintstones,1960,tt0053502,,existing protected,live export
+7,Saturday Cartoons,8,8.0,The Jetsons,1962,tt0055683,,existing protected,live export
+8,Saturday Cartoons,9,9.0,Recess,1997,tt0126170,,existing protected,live export
+9,Saturday Cartoons,10,10.0,Rugrats,1991,tt0101188,,existing protected,live export
+10,Saturday Cartoons,11,11.0,Garfield and Friends,1988,tt0094469,,existing protected,live export
+11,Saturday Cartoons,12,12.0,The Smurfs,1981,tt0081933,,existing protected,live export
+12,Saturday Cartoons,13,13.0,Animaniacs,1993,tt0105941,,existing protected,live export
+13,Saturday Cartoons,14,14.0,Tiny Toon Adventures,1990,tt0098929,,existing protected,live export
+14,Saturday Cartoons,15,15.0,Pinky and the Brain,1995,tt0112123,,existing protected,live export
+15,Saturday Cartoons,16,16.0,The Bugs Bunny Show,1983,tt0053488,,existing protected,live export
+16,Saturday Cartoons,17,17.0,DuckTales,1987,tt0092345,,existing protected,live export
+17,Saturday Cartoons,18,18.0,DuckTales,2017,tt5531466,,existing protected,live export
+18,Saturday Cartoons,19,,Adventures of Sonic the Hedgehog,1993,,44.0,identity candidate,TV Station candidate inventory
+19,Saturday Cartoons,20,19.0,Gravity Falls,2012,tt1865718,,existing protected,live export
+20,Saturday Cartoons,21,20.0,The Amazing World of Gumball,2011,tt1942683,,existing protected,live export
+21,Saturday Cartoons,22,21.0,The Wonderfully Weird World of Gumball,2025,tt36985473,,existing protected,live export
+22,Saturday Cartoons,23,22.0,Adventure Time,2010,tt1305826,,existing protected,live export
+23,Saturday Cartoons,24,,The Penguins of Madagascar,2008,tt0892700,7869.0,identity candidate,TV Station archived metadata
+24,Saturday Cartoons,25,23.0,Regular Show,2010,tt1710308,,existing protected,live export
+25,Saturday Cartoons,26,24.0,Dexter's Laboratory,1996,tt0115157,,existing protected,live export
+26,Saturday Cartoons,27,25.0,Johnny Bravo,1997,tt0118360,,existing protected,live export
+27,Saturday Cartoons,28,26.0,"Ed, Edd n Eddy",1999,tt0184111,,existing protected,live export
+28,Saturday Cartoons,29,27.0,Courage the Cowardly Dog,1999,tt0220880,,existing protected,live export
+29,Saturday Cartoons,30,28.0,Foster's Home for Imaginary Friends,2004,tt0419326,,existing protected,live export
+30,Saturday Cartoons,31,29.0,The Grim Adventures of Billy & Mandy,2001,tt0292800,,existing protected,live export
+31,Saturday Cartoons,32,30.0,Doug,1991,tt0101084,,existing protected,live export
+32,Saturday Cartoons,33,31.0,Alvin and the Chipmunks,1983,tt0084972,,existing protected,live export
+33,Saturday Cartoons,34,32.0,The Pink Panther Show,1969,tt0063939,,existing protected,live export
+34,Saturday Cartoons,35,,The Garfield Show,2009,,18352.0,identity candidate,TV Station candidate inventory
+35,Saturday Cartoons,36,33.0,The Yogi Bear Show,1961,tt0255768,,existing protected,live export
+36,Saturday Cartoons,37,34.0,Inspector Gadget,1983,tt0085033,,existing protected,live export
+37,Saturday Cartoons,38,35.0,The Woody Woodpecker Show,1957,tt0184175,,existing protected,live export
+38,Saturday Cartoons,39,36.0,The Adventures of Jimmy Neutron: Boy Genius,2002,tt0320808,,existing protected,live export
+39,Saturday Cartoons,40,37.0,Rocko's Modern Life,1993,tt0106115,,existing protected,live export
+40,Saturday Cartoons,41,38.0,CatDog,1998,tt0154061,,existing protected,live export
+41,Saturday Cartoons,42,39.0,The Wild Thornberrys,1998,tt0167743,,existing protected,live export
+42,Saturday Cartoons,43,40.0,The Angry Beavers,1997,tt0131664,,existing protected,live export
+43,Saturday Cartoons,44,41.0,The Ren & Stimpy Show,1991,tt0101178,,existing protected,live export
+44,Saturday Cartoons,45,42.0,Invader ZIM,2001,tt0235923,,existing protected,live export
+45,Saturday Cartoons,46,43.0,The Loud House,2016,tt4859164,,existing protected,live export
+46,Saturday Cartoons,47,44.0,The Magic School Bus,1994,tt0108847,,existing protected,live export
+47,Saturday Cartoons,48,45.0,Chip 'n Dale Rescue Rangers,1989,tt0096557,,existing protected,live export
+48,Saturday Cartoons,49,,The Real Ghostbusters,1986,tt0090506,2286.0,identity candidate,TV Station archived metadata
+49,Saturday Cartoons,50,46.0,TaleSpin,1990,tt0098924,,existing protected,live export
+50,Saturday Cartoons,51,,The New Woody Woodpecker Show,1999,,9980.0,identity candidate,TV Station candidate inventory
+51,Saturday Cartoons,52,47.0,Goof Troop,1992,tt0103428,,existing protected,live export
+52,Saturday Cartoons,53,,Bonkers,1993,,6616.0,identity candidate,TV Station candidate inventory
+53,Saturday Cartoons,54,48.0,The Fairly OddParents: A New Wish,2024,tt31456372,,existing protected,live export
+54,Saturday Cartoons,55,49.0,All Grown Up!,2003,tt0387714,,existing protected,live export
+55,Saturday Cartoons,56,50.0,The New Scooby-Doo Movies,1972,tt0068112,,existing protected,live export
+56,Saturday Cartoons,57,51.0,The Scooby-Doo Show,1976,tt0074053,,existing protected,live export
+57,Saturday Cartoons,58,52.0,A Pup Named Scooby-Doo,1988,tt0094531,,existing protected,live export
+58,Saturday Cartoons,59,53.0,What's New Scooby-Doo?,2002,tt0306274,,existing protected,live export
+59,Saturday Cartoons,60,,The New Scooby and Scrappy-Doo Show,1983,,230.0,identity candidate,TV Station candidate inventory
+60,Saturday Cartoons,61,54.0,Scooby-Doo! Mystery Incorporated,2010,tt1660055,,existing protected,live export
+61,Saturday Cartoons,62,,Scooby-Doo and Scrappy-Doo,1979,,6005.0,identity candidate,TV Station candidate inventory
+62,Saturday Cartoons,63,,"Be Cool, Scooby-Doo!",2015,,64228.0,identity candidate,TV Station candidate inventory
+63,Saturday Cartoons,64,55.0,The Looney Tunes Show,2011,tt1726839,,existing protected,live export
+64,Saturday Cartoons,65,,Tiny Toons Looniversity,2023,tt13362852,155779.0,identity candidate,TV Station archived metadata
+65,Saturday Cartoons,66,56.0,Looney Tunes Cartoons,2020,tt8543208,,existing protected,live export
+66,Saturday Cartoons,67,57.0,New Looney Tunes,2015,tt4558858,,existing protected,live export
+67,Saturday Cartoons,68,58.0,The Tom and Jerry Show,1975,tt0130417,,existing protected,live export
+68,Saturday Cartoons,69,59.0,Tom and Jerry Kids Show,1990,tt0198254,,existing protected,live export
+69,Saturday Cartoons,70,60.0,The Tom and Jerry Show,2014,tt3559124,,existing protected,live export
+70,Saturday Cartoons,71,,Tom and Jerry Tales,2006,,676.0,identity candidate,TV Station candidate inventory
+71,Saturday Cartoons,72,61.0,Codename: Kids Next Door,2002,tt0312109,,existing protected,live export
+72,Saturday Cartoons,73,62.0,Kim Possible,2002,tt0278866,,existing protected,live export
+73,Saturday Cartoons,74,63.0,Camp Lazlo,2005,tt0419315,,existing protected,live export
+74,Saturday Cartoons,75,64.0,Chowder,2007,tt1140100,,existing protected,live export
+75,Saturday Cartoons,76,,The Powerpuff Girls,1998,tt0175058,607.0,identity candidate,TV Station archived metadata
+76,Saturday Cartoons,77,65.0,The Marvelous Misadventures of Flapjack,2008,tt1178180,,existing protected,live export
+77,Saturday Cartoons,78,66.0,Over the Garden Wall,2014,tt3718778,,existing protected,live export
+78,Saturday Cartoons,79,67.0,Steven Universe,2013,tt3061046,,existing protected,live export
+79,Saturday Cartoons,80,68.0,Steven Universe Future,2019,tt13714610,,existing protected,live export
+80,Saturday Cartoons,81,69.0,We Bare Bears,2015,tt4839610,,existing protected,live export
+81,Saturday Cartoons,82,70.0,Craig of the Creek,2018,tt7713450,,existing protected,live export
+82,Saturday Cartoons,83,71.0,Clarence,2014,tt3061050,,existing protected,live export
+83,Saturday Cartoons,84,72.0,Infinity Train,2019,tt8146754,,existing protected,live export
+84,Saturday Cartoons,85,73.0,ChalkZone,2002,tt0235916,,existing protected,live export
+85,Saturday Cartoons,86,74.0,My Life as a Teenage Robot,2002,tt0318233,,existing protected,live export
+86,Saturday Cartoons,87,75.0,Rocket Power,1999,tt0244926,,existing protected,live export
+87,Saturday Cartoons,88,76.0,As Told By Ginger,2000,tt0235911,,existing protected,live export
+88,Saturday Cartoons,89,,Wayside,2007,,3412.0,identity candidate,TV Station candidate inventory
+89,Saturday Cartoons,90,77.0,Aaahh!!! Real Monsters,1994,tt0108684,,existing protected,live export
+90,Saturday Cartoons,91,,The Mighty B!,2008,,15641.0,identity candidate,TV Station candidate inventory
+91,Saturday Cartoons,92,78.0,The Casagrandes,2019,tt9165462,,existing protected,live export
+92,Saturday Cartoons,93,,Harvey Beaks,2015,,62487.0,identity candidate,TV Station candidate inventory
+93,Saturday Cartoons,94,79.0,Aladdin,1994,tt0105935,,existing protected,live export
+94,Saturday Cartoons,95,80.0,Timon & Pumbaa,1995,tt0112197,,existing protected,live export
+95,Saturday Cartoons,96,81.0,Hercules,1998,tt0138967,,existing protected,live export
+96,Saturday Cartoons,97,82.0,Lilo & Stitch: The Series,2003,tt0364774,,existing protected,live export
+97,Saturday Cartoons,98,83.0,House of Mouse,2001,tt0272388,,existing protected,live export
+98,Saturday Cartoons,99,84.0,101 Dalmatians: The Series,1997,tt0144700,,existing protected,live export
+99,Saturday Cartoons,100,85.0,American Dragon: Jake Long,2005,tt0429305,,existing protected,live export
+100,Saturday Cartoons,101,86.0,The Emperor's New School,2006,tt0465327,,existing protected,live export
+101,Saturday Cartoons,102,87.0,The Proud Family,2001,tt0293737,,existing protected,live export
+102,Saturday Cartoons,103,88.0,The Proud Family: Louder and Prouder,2022,tt11871764,,existing protected,live export
+103,Saturday Cartoons,104,89.0,The Weekenders,2000,tt0237987,,existing protected,live export
+104,Saturday Cartoons,105,90.0,Pepper Ann,1997,tt0128890,,existing protected,live export
+105,Saturday Cartoons,106,,Fillmore!,2002,,1547.0,identity candidate,TV Station candidate inventory
+106,Saturday Cartoons,107,91.0,Star vs. the Forces of Evil,2015,tt2758770,,existing protected,live export
+107,Saturday Cartoons,108,92.0,Amphibia,2019,tt8050740,,existing protected,live export
+108,Saturday Cartoons,109,93.0,The Owl House,2020,tt8050756,,existing protected,live export
+109,Saturday Cartoons,110,,Duck Dodgers,2003,,216.0,identity candidate,TV Station candidate inventory
+110,Saturday Cartoons,111,94.0,Big City Greens,2018,tt7165904,,existing protected,live export
+111,Saturday Cartoons,112,95.0,The Ghost and Molly McGee,2021,tt10684374,,existing protected,live export
+112,Saturday Cartoons,113,96.0,Mickey Mouse,2013,tt2768802,,existing protected,live export
+113,Saturday Cartoons,114,97.0,The Wonderful World of Mickey Mouse,2020,tt13089270,,existing protected,live export
+114,Saturday Cartoons,115,98.0,Wander Over Yonder,2013,tt2252938,,existing protected,live export
+115,Saturday Cartoons,116,99.0,Trolls: The Beat Goes On!,2018,tt7539608,,existing protected,live export
+116,Saturday Cartoons,117,,Kung Fu Panda: Legends of Awesomeness,2011,tt1545214,39898.0,identity candidate,TV Station archived metadata
+117,Saturday Cartoons,118,,Kung Fu Panda: The Dragon Knight,2022,,129959.0,identity candidate,TV Station candidate inventory
+118,Saturday Cartoons,119,100.0,Trolls: TrollsTopia,2020,tt11714932,,existing protected,live export
+119,Saturday Cartoons,120,,Dragons: Riders of Berk,2012,,,lookup needed,editorial proposal
+120,Saturday Cartoons,121,,Dragons: Race to the Edge,2015,tt4816058,78173.0,identity candidate,TV Station archived metadata
+121,Saturday Cartoons,122,,The Adventures of Paddington Bear,1997,,11732.0,identity candidate,TV Station candidate inventory
+122,Saturday Cartoons,123,101.0,The Boss Baby: Back in Business,2018,tt7741824,,existing protected,live export
+123,Saturday Cartoons,124,102.0,The Adventures of Puss in Boots,2015,tt3807034,,existing protected,live export
+124,Saturday Cartoons,125,,All Hail King Julien,2014,,61751.0,identity candidate,TV Station candidate inventory
+125,Saturday Cartoons,126,103.0,The Bullwinkle Show,1959,tt0052507,,existing protected,live export
+126,Saturday Cartoons,127,,The Quick Draw McGraw Show,1959,,38960.0,identity candidate,TV Station candidate inventory
+127,Saturday Cartoons,128,,Top Cat,1961,tt0054572,4232.0,identity candidate,TV Station archived metadata
+128,Saturday Cartoons,129,,Wacky Races,1968,tt0122365,985.0,identity candidate,TV Station archived metadata
+129,Saturday Cartoons,130,104.0,The Huckleberry Hound Show,1958,tt0051283,,existing protected,live export
+130,Saturday Cartoons,131,,Hong Kong Phooey,1974,,10106.0,identity candidate,TV Station candidate inventory
+131,Saturday Cartoons,132,,Captain Caveman and the Teen Angels,1977,tt0284712,,identity candidate,IMDb public search
+132,Saturday Cartoons,133,105.0,Johnny Test,2005,tt0454349,,existing protected,live export
+133,Saturday Cartoons,134,,The 7D,2014,,61119.0,identity candidate,TV Station candidate inventory
+134,Saturday Cartoons,135,,Fish Hooks,2010,,31499.0,identity candidate,TV Station candidate inventory
+135,Saturday Cartoons,136,,Milo Murphy’s Law,2016,,67549.0,identity candidate,TV Station candidate inventory
+136,Saturday Cartoons,137,106.0,Back at the Barnyard,2007,tt0857277,,existing protected,live export
+137,Saturday Cartoons,138,,The Cuphead Show!,2022,tt10611608,103786.0,identity candidate,TV Station archived metadata
+138,Saturday Cartoons,139,,The Adventures of Rocky and Bullwinkle,2018,,,lookup needed,editorial proposal
+139,Saturday Cartoons,140,,The Snoopy Show,2021,,110948.0,identity candidate,TV Station candidate inventory
+140,Saturday Cartoons,141,,Sonic Boom,2014,,62211.0,identity candidate,TV Station candidate inventory
+141,Saturday Cartoons,142,,Sonic Prime,2022,tt13961348,115577.0,identity candidate,TV Station archived metadata
+142,Superhero Cartoons,1,1.0,Jonny Quest,1964,tt0057730,,existing protected,live export
+143,Superhero Cartoons,2,2.0,Space Ghost and Dino Boy,1966,tt0060026,,existing protected,live export
+144,Superhero Cartoons,3,3.0,Fantastic Four,1967,tt0061250,,existing protected,live export
+145,Superhero Cartoons,4,,Super Friends,1973,,936.0,identity candidate,TV Station candidate inventory
+146,Superhero Cartoons,5,4.0,The All-New Super Friends Hour,1977,tmdb:10159,,existing protected,live export
+147,Superhero Cartoons,6,,Challenge of the Superfriends,1978,tt0075473,10610.0,identity candidate,historical Recess list
+148,Superhero Cartoons,7,,The New Adventures of Batman,1977,,10502.0,identity candidate,TV Station candidate inventory
+149,Superhero Cartoons,8,5.0,Thundarr the Barbarian,1980,tt0181262,,existing protected,live export
+150,Superhero Cartoons,9,6.0,Spider-Man,1981,tt0081938,,existing protected,live export
+151,Superhero Cartoons,10,7.0,Spider-Man and His Amazing Friends,1981,tt0083481,,existing protected,live export
+152,Superhero Cartoons,11,8.0,The Incredible Hulk,1982,tt0083430,,existing protected,live export
+153,Superhero Cartoons,12,9.0,He-Man and the Masters of the Universe,1983,tt0126158,,existing protected,live export
+154,Superhero Cartoons,13,10.0,Dungeons & Dragons,1983,tt0085011,,existing protected,live export
+155,Superhero Cartoons,14,11.0,Voltron: Defender of the Universe,1984,tt0086824,,existing protected,live export
+156,Superhero Cartoons,15,12.0,The Transformers,1984,tt0086817,,existing protected,live export
+157,Superhero Cartoons,16,13.0,ThunderCats,1985,tt0088631,,existing protected,live export
+158,Superhero Cartoons,17,14.0,She-Ra: Princess of Power,1985,tt0126171,,existing protected,live export
+159,Superhero Cartoons,18,15.0,G.I. Joe,1985,tt0086719,,existing protected,live export
+160,Superhero Cartoons,19,16.0,M.A.S.K.,1985,tt0088563,,existing protected,live export
+161,Superhero Cartoons,20,,The Super Powers Team: Galactic Guardians,1985,,10156.0,identity candidate,TV Station candidate inventory
+162,Superhero Cartoons,21,17.0,The Centurions,1986,tt0236893,,existing protected,live export
+163,Superhero Cartoons,22,18.0,SilverHawks,1986,tt0090520,,existing protected,live export
+164,Superhero Cartoons,23,,The Real Ghostbusters,1986,tt0090506,2286.0,identity candidate,TV Station archived metadata
+165,Superhero Cartoons,24,19.0,BraveStarr,1987,tt0127471,,existing protected,live export
+166,Superhero Cartoons,25,20.0,Teenage Mutant Ninja Turtles,1987,tt0131613,,existing protected,live export
+167,Superhero Cartoons,26,21.0,Captain Planet and the Planeteers,1990,tt0098763,,existing protected,live export
+168,Superhero Cartoons,27,22.0,The Pirates of Dark Water,1991,tt0101169,,existing protected,live export
+169,Superhero Cartoons,28,23.0,Toxic Crusaders,1991,tt0173344,,existing protected,live export
+170,Superhero Cartoons,29,24.0,Darkwing Duck,1991,tt0101076,,existing protected,live export
+171,Superhero Cartoons,30,25.0,Batman: The Animated Series,1992,tt0103359,,existing protected,live export
+172,Superhero Cartoons,31,26.0,X-Men: The Animated Series,1992,tt0103584,,existing protected,live export
+173,Superhero Cartoons,32,27.0,Mighty Max,1993,tt0140749,,existing protected,live export
+174,Superhero Cartoons,33,28.0,Swat Kats: The Radical Squadron,1993,tt0126173,,existing protected,live export
+175,Superhero Cartoons,34,29.0,Sonic the Hedgehog,1993,tt0106140,,existing protected,live export
+176,Superhero Cartoons,35,30.0,Biker Mice from Mars,1993,tt0147752,,existing protected,live export
+177,Superhero Cartoons,36,,Adventures of Sonic the Hedgehog,1993,,44.0,identity candidate,TV Station candidate inventory
+178,Superhero Cartoons,37,31.0,ReBoot,1994,tt0108903,,existing protected,live export
+179,Superhero Cartoons,38,32.0,The Tick,1994,tt0112196,,existing protected,live export
+180,Superhero Cartoons,39,33.0,Street Sharks,1994,tt0103559,,existing protected,live export
+181,Superhero Cartoons,40,34.0,Mega Man,1994,tt0165046,,existing protected,live export
+182,Superhero Cartoons,41,35.0,Iron Man,1994,tt0115218,,existing protected,live export
+183,Superhero Cartoons,42,36.0,Fantastic Four,1994,tt0187635,,existing protected,live export
+184,Superhero Cartoons,43,37.0,Gargoyles,1994,tt0108783,,existing protected,live export
+185,Superhero Cartoons,44,38.0,Spider-Man: The Animated Series,1994,tt0112175,,existing protected,live export
+186,Superhero Cartoons,45,39.0,The Mask,1995,tt0112064,,existing protected,live export
+187,Superhero Cartoons,46,40.0,Freakazoid!,1995,tt0111970,,existing protected,live export
+188,Superhero Cartoons,47,41.0,Earthworm Jim,1995,tt0111948,,existing protected,live export
+189,Superhero Cartoons,48,42.0,Superman: The Animated Series,1996,tt0115378,,existing protected,live export
+190,Superhero Cartoons,49,43.0,The Incredible Hulk,1996,tt0115215,,existing protected,live export
+191,Superhero Cartoons,50,44.0,Beast Wars: Transformers,1996,tt0115108,,existing protected,live export
+192,Superhero Cartoons,51,,The Real Adventures of Jonny Quest,1996,tt0115329,1168.0,canonical IMDb alias check needed,historical Recess list
+193,Superhero Cartoons,52,,Mighty Ducks,1996,tt0115269,,identity candidate,historical Recess list
+194,Superhero Cartoons,53,45.0,The New Batman Adventures,1997,tt0118266,,existing protected,live export
+195,Superhero Cartoons,54,,Extreme Ghostbusters,1997,,4793.0,identity candidate,TV Station candidate inventory
+196,Superhero Cartoons,55,46.0,Silver Surfer,1998,tt0203268,,existing protected,live export
+197,Superhero Cartoons,56,47.0,The Powerpuff Girls,1998,tt0175058,,existing protected,live export
+198,Superhero Cartoons,57,48.0,Batman Beyond,1999,tt0147746,,existing protected,live export
+199,Superhero Cartoons,58,49.0,Spider-Man Unlimited,1999,tt0207120,,existing protected,live export
+200,Superhero Cartoons,59,,Beast Machines: Transformers,1999,,932.0,identity candidate,TV Station candidate inventory
+201,Superhero Cartoons,60,50.0,Static Shock,2000,tt0247729,,existing protected,live export
+202,Superhero Cartoons,61,51.0,X-Men: Evolution,2000,tt0247827,,existing protected,live export
+203,Superhero Cartoons,62,,Jackie Chan Adventures,2000,tt0259141,240.0,identity candidate,TV Station archived metadata
+204,Superhero Cartoons,63,52.0,Samurai Jack,2001,tt0278238,,existing protected,live export
+205,Superhero Cartoons,64,53.0,Justice League,2001,tt0275137,,existing protected,live export
+206,Superhero Cartoons,65,54.0,He-Man and the Masters of the Universe,2002,tt0331744,,existing protected,live export
+207,Superhero Cartoons,66,55.0,Teenage Mutant Ninja Turtles,2003,tt0318913,,existing protected,live export
+208,Superhero Cartoons,67,56.0,Teen Titans,2003,tt0343314,,existing protected,live export
+209,Superhero Cartoons,68,57.0,Star Wars: Clone Wars,2003,tt0361243,,existing protected,live export
+210,Superhero Cartoons,69,,Spider-Man: The New Animated Series,2003,,1664.0,identity candidate,TV Station candidate inventory
+211,Superhero Cartoons,70,58.0,Danny Phantom,2004,tt0366005,,existing protected,live export
+212,Superhero Cartoons,71,59.0,Justice League Unlimited,2004,tt6025022,,existing protected,live export
+213,Superhero Cartoons,72,60.0,The Batman,2004,tt0398417,,existing protected,live export
+214,Superhero Cartoons,73,61.0,Avatar: The Last Airbender,2005,tt0417299,,existing protected,live export
+215,Superhero Cartoons,74,62.0,Ben 10,2005,tt0760437,,existing protected,live export
+216,Superhero Cartoons,75,,Krypto the Superdog,2005,,1453.0,identity candidate,TV Station candidate inventory
+217,Superhero Cartoons,76,63.0,Transformers: Animated,2007,tt1055335,,existing protected,live export
+218,Superhero Cartoons,77,64.0,The Spectacular Spider-Man,2008,tt0976192,,existing protected,live export
+219,Superhero Cartoons,78,65.0,Ben 10: Alien Force,2008,tt1192169,,existing protected,live export
+220,Superhero Cartoons,79,66.0,Wolverine and the X-Men,2009,tt0772145,,existing protected,live export
+221,Superhero Cartoons,80,67.0,Star Wars: The Clone Wars,2008,tt0458290,,existing protected,live export
+222,Superhero Cartoons,81,68.0,Batman: The Brave and the Bold,2008,tt1213218,,existing protected,live export
+223,Superhero Cartoons,82,,Iron Man: Armored Adventures,2009,,7330.0,identity candidate,TV Station candidate inventory
+224,Superhero Cartoons,83,69.0,Ben 10: Ultimate Alien,2010,tt1622696,,existing protected,live export
+225,Superhero Cartoons,84,70.0,Generator Rex,2010,tt1636691,,existing protected,live export
+226,Superhero Cartoons,85,71.0,Sym-Bionic Titan,2010,tt1709198,,existing protected,live export
+227,Superhero Cartoons,86,72.0,The Avengers: Earth's Mightiest Heroes,2010,tt1626038,,existing protected,live export
+228,Superhero Cartoons,87,73.0,Young Justice,2010,tt1641384,,existing protected,live export
+229,Superhero Cartoons,88,74.0,G.I. Joe: Renegades,2010,tt1705038,,existing protected,live export
+230,Superhero Cartoons,89,75.0,Transformers: Prime,2010,tt1659175,,existing protected,live export
+231,Superhero Cartoons,90,76.0,ThunderCats,2011,tt1666278,,existing protected,live export
+232,Superhero Cartoons,91,77.0,Green Lantern: The Animated Series,2011,tt1724587,,existing protected,live export
+233,Superhero Cartoons,92,78.0,Ultimate Spider-Man,2012,tt1722512,,existing protected,live export
+234,Superhero Cartoons,93,79.0,The Legend of Korra,2012,tt1695360,,existing protected,live export
+235,Superhero Cartoons,94,80.0,Ben 10: Omniverse,2012,tt2293002,,existing protected,live export
+236,Superhero Cartoons,95,81.0,Teenage Mutant Ninja Turtles,2012,tt1877889,,existing protected,live export
+237,Superhero Cartoons,96,82.0,Teen Titans Go!,2013,tt2771780,,existing protected,live export
+238,Superhero Cartoons,97,83.0,Marvel's Avengers Assemble,2013,tt2455546,,existing protected,live export
+239,Superhero Cartoons,98,84.0,Beware the Batman,2013,tt2329077,,existing protected,live export
+240,Superhero Cartoons,99,85.0,Star Wars Rebels,2014,tt2930604,,existing protected,live export
+241,Superhero Cartoons,100,86.0,Marvel's Guardians of the Galaxy,2015,tt4176370,,existing protected,live export
+242,Superhero Cartoons,101,87.0,Voltron: Legendary Defender,2016,tt5580664,,existing protected,live export
+243,Superhero Cartoons,102,88.0,Ben 10,2016,tt6148376,,existing protected,live export
+244,Superhero Cartoons,103,89.0,Marvel's Spider-Man,2017,tt6135682,,existing protected,live export
+245,Superhero Cartoons,104,90.0,Rise of the Teenage Mutant Ninja Turtles,2018,tt6601082,,existing protected,live export
+246,Superhero Cartoons,105,91.0,She-Ra and the Princesses of Power,2018,tt7745956,,existing protected,live export
+247,Superhero Cartoons,106,,ThunderCats Roar,2020,,79694.0,identity candidate,TV Station candidate inventory
+248,Superhero Cartoons,107,92.0,Transformers: War for Cybertron Trilogy,2021,tt9789660,,existing protected,live export
+249,Superhero Cartoons,108,93.0,Star Wars: The Bad Batch,2021,tt12708542,,existing protected,live export
+250,Superhero Cartoons,109,94.0,What If…?,2021,tt10168312,,existing protected,live export
+251,Superhero Cartoons,110,,Transformers: EarthSpark,2022,tt18259002,157747.0,identity candidate,historical Recess list
+252,Superhero Cartoons,111,,He-Man and the Masters of the Universe,2021,,96659.0,identity candidate,TV Station candidate inventory
+253,Superhero Cartoons,112,,Masters of the Universe: Revelation,2021,,96658.0,identity candidate,TV Station candidate inventory
+254,Superhero Cartoons,113,95.0,My Adventures with Superman,2023,tt14681924,,existing protected,live export
+255,Superhero Cartoons,114,96.0,X-Men '97,2024,tt16026746,,existing protected,live export
+256,Superhero Cartoons,115,97.0,Batman: Caped Crusader,2024,tt14681596,,existing protected,live export
+257,Superhero Cartoons,116,98.0,Tales of the Teenage Mutant Ninja Turtles,2024,tt28521741,,existing protected,live export
+258,Superhero Cartoons,117,,Masters of the Universe: Revolution,2024,tt27052533,234721.0,identity candidate,TV Station archived metadata
+259,Superhero Cartoons,118,99.0,Your Friendly Neighborhood Spider-Man,2025,tt16027074,,existing protected,live export
+260,Live-Action Shows,1,1.0,Power Rangers,1993,tt0106064,,existing protected,live export
+261,Live-Action Shows,2,2.0,Boy Meets World,1993,tt0105958,,existing protected,live export
+262,Live-Action Shows,3,3.0,Girl Meets World,2014,tt2543796,,existing protected,live export
+263,Live-Action Shows,4,4.0,Full House,1987,tt0092359,,existing protected,live export
+264,Live-Action Shows,5,5.0,Fuller House,2016,tt3986586,,existing protected,live export
+265,Live-Action Shows,6,6.0,The Fresh Prince of Bel-Air,1990,tt0098800,,existing protected,live export
+266,Live-Action Shows,7,7.0,Family Matters,1989,tt0096579,,existing protected,live export
+267,Live-Action Shows,8,8.0,Saved by the Bell,1989,tt0096694,,existing protected,live export
+268,Live-Action Shows,9,,Saved by the Bell: The College Years,1993,,2014.0,identity candidate,TV Station candidate inventory
+269,Live-Action Shows,10,9.0,"Sabrina, The Teenage Witch",1996,tt0115341,,existing protected,live export
+270,Live-Action Shows,11,10.0,Malcolm in the Middle,2000,tt0212671,,existing protected,live export
+271,Live-Action Shows,12,11.0,The Wonder Years,1988,tt0094582,,existing protected,live export
+272,Live-Action Shows,13,12.0,The Goldbergs,2013,tt2712740,,existing protected,live export
+273,Live-Action Shows,14,13.0,The Middle,2009,tt1442464,,existing protected,live export
+274,Live-Action Shows,15,14.0,Everybody Hates Chris,2005,tt0460637,,existing protected,live export
+275,Live-Action Shows,16,,Dinosaurs,1991,tt0101081,3763.0,identity candidate,TV Station archived metadata
+276,Live-Action Shows,17,15.0,Goosebumps,1995,tt0111987,,existing protected,live export
+277,Live-Action Shows,18,,Are You Afraid of the Dark?,1990,tt0103352,,canonical IMDb alias check needed,IMDb public search
+278,Live-Action Shows,19,,The Muppet Show,1976,tt0074028,4459.0,identity candidate,TV Station archived metadata
+279,Live-Action Shows,20,16.0,Animorphs,1998,tt0154147,,existing protected,live export
+280,Live-Action Shows,21,,The Journey of Allen Strange,1997,,4661.0,identity candidate,TV Station candidate inventory
+281,Live-Action Shows,22,17.0,"Sister, Sister",1994,tt0108927,,existing protected,live export
+282,Live-Action Shows,23,18.0,Kenan & Kel,1996,tt0115231,,existing protected,live export
+283,Live-Action Shows,24,19.0,All That,1994,tt0111875,,existing protected,live export
+284,Live-Action Shows,25,,Roundhouse,1992,,6594.0,identity candidate,TV Station candidate inventory
+285,Live-Action Shows,26,20.0,Drake & Josh,2004,tt0363328,,existing protected,live export
+286,Live-Action Shows,27,21.0,iCarly,2007,tt0972534,,existing protected,live export
+287,Live-Action Shows,28,32.0,Hannah Montana,2006,tt0493093,,existing protected,live export
+288,Live-Action Shows,29,22.0,Victorious,2010,tt1604099,,existing protected,live export
+289,Live-Action Shows,30,23.0,Sam & Cat,2013,tt2487090,,existing protected,live export
+290,Live-Action Shows,31,24.0,The Suite Life of Zack & Cody,2005,tt0426371,,existing protected,live export
+291,Live-Action Shows,32,25.0,The Suite Life on Deck,2008,tt1181917,,existing protected,live export
+292,Live-Action Shows,33,26.0,Wizards of Waverly Place,2007,tt0799922,,existing protected,live export
+293,Live-Action Shows,34,27.0,Wizards Beyond Waverly Place,2024,tt31867798,,existing protected,live export
+294,Live-Action Shows,35,28.0,That's So Raven,2003,tt0300865,,existing protected,live export
+295,Live-Action Shows,36,29.0,Raven's Home,2017,tt6311972,,existing protected,live export
+296,Live-Action Shows,37,30.0,Lizzie McGuire,2001,tt0273366,,existing protected,live export
+297,Live-Action Shows,38,31.0,Even Stevens,2000,tt0206511,,existing protected,live export
+298,Live-Action Shows,39,33.0,Zoey 101,2005,tt0415463,,existing protected,live export
+299,Live-Action Shows,40,34.0,Ned's Declassified School Survival Guide,2004,tt0405576,,existing protected,live export
+300,Live-Action Shows,41,,Step by Step,1991,tt0101205,2617.0,identity candidate,TV Station archived metadata
+301,Live-Action Shows,42,,The Nanny,1993,tt0106080,2352.0,identity candidate,TV Station archived metadata
+302,Live-Action Shows,43,,Home Improvement,1991,tt0101120,1558.0,identity candidate,TV Station archived metadata
+303,Live-Action Shows,44,,Growing Pains,1985,tt0088527,54.0,identity candidate,TV Station archived metadata
+304,Live-Action Shows,45,,The Brady Bunch,1969,tt0063878,2126.0,identity candidate,TV Station archived metadata
+305,Live-Action Shows,46,,The Wonder Years,2021,tt12682076,126164.0,identity candidate,TV Station archived metadata
+306,Live-Action Shows,47,,The Cosby Show,1984,tt0086687,1759.0,identity candidate,TV Station archived metadata
+307,Live-Action Shows,48,,The Naked Brothers Band,2007,,3878.0,identity candidate,TV Station candidate inventory
+308,Live-Action Shows,49,35.0,The Amanda Show,1999,tt0217910,,existing protected,live export
+309,Live-Action Shows,50,36.0,Bill Nye: The Science Guy,1993,tt0173528,,existing protected,live export
+310,Live-Action Shows,51,37.0,Good Luck Charlie,2010,tt1415889,,existing protected,live export
+311,Live-Action Shows,52,,Cousins for Life,2018,,,lookup needed,editorial proposal
+312,Live-Action Shows,53,38.0,Jessie,2011,tt1865769,,existing protected,live export
+313,Live-Action Shows,54,39.0,Bunk'd,2015,tt4591680,,existing protected,live export
+314,Live-Action Shows,55,,Best Friends Whenever,2015,,62783.0,identity candidate,TV Station candidate inventory
+315,Live-Action Shows,56,40.0,Lab Rats,2012,tt1991564,,existing protected,live export
+316,Live-Action Shows,57,41.0,Lab Rats: Elite Force,2016,tt5118450,,existing protected,live export
+317,Live-Action Shows,58,42.0,Kickin' It,2011,tt1765622,,existing protected,live export
+318,Live-Action Shows,59,43.0,Pair of Kings,2010,tt1571313,,existing protected,live export
+319,Live-Action Shows,60,,Mighty Med,2013,,57961.0,identity candidate,TV Station candidate inventory
+320,Live-Action Shows,61,44.0,The Thundermans,2013,tt2712516,,existing protected,live export
+321,Live-Action Shows,62,45.0,Henry Danger,2014,tt3596174,,existing protected,live export
+322,Live-Action Shows,63,,The Thundermans: Undercover,2025,,254653.0,identity candidate,TV Station candidate inventory
+323,Live-Action Shows,64,46.0,Danger Force,2020,tt11833388,,existing protected,live export
+324,Live-Action Shows,65,47.0,Phil of the Future,2004,tt0340281,,existing protected,live export
+325,Live-Action Shows,66,48.0,Big Time Rush,2009,tt1131746,,existing protected,live export
+326,Live-Action Shows,67,,"True Jackson, VP",2008,,7714.0,identity candidate,TV Station candidate inventory
+327,Live-Action Shows,68,49.0,Austin & Ally,2011,tt1830491,,existing protected,live export
+328,Live-Action Shows,69,50.0,Shake It Up,2010,tt1661326,,existing protected,live export
+329,Live-Action Shows,70,51.0,K.C. Undercover,2015,tt3598030,,existing protected,live export
+330,Live-Action Shows,71,52.0,Liv and Maddie,2013,tt2794380,,existing protected,live export
+331,Live-Action Shows,72,,A.N.T. Farm,2011,,34573.0,identity candidate,TV Station candidate inventory
+332,Live-Action Shows,73,,Dog with a Blog,2012,,43775.0,identity candidate,TV Station candidate inventory
+333,Live-Action Shows,74,,I Didn’t Do It,2014,,54327.0,identity candidate,TV Station candidate inventory
+334,Live-Action Shows,75,,Stuck in the Middle,2016,,65291.0,identity candidate,TV Station candidate inventory
+335,Live-Action Shows,76,53.0,Smart Guy,1997,tt0118466,,existing protected,live export
+336,Live-Action Shows,77,54.0,Clarissa Explains It All,1991,tt0101065,,existing protected,live export
+337,Live-Action Shows,78,,The Mystery Files of Shelby Woo,1996,,,lookup needed,editorial proposal
+338,Live-Action Shows,79,,Punky Brewster,1984,,2553.0,identity candidate,TV Station candidate inventory
+339,Live-Action Shows,80,55.0,The Adventures of Pete & Pete,1993,tt0105933,,existing protected,live export
+340,Live-Action Shows,81,56.0,The Secret World of Alex Mack,1994,tt0108921,,existing protected,live export
+341,Live-Action Shows,82,57.0,Salute Your Shorts,1991,tt0101190,,existing protected,live export
+342,Live-Action Shows,83,58.0,Hey Dude,1989,tt0096610,,existing protected,live export
+343,Live-Action Shows,84,59.0,The Famous Jett Jackson,1998,tt0174388,,existing protected,live export
+344,Live-Action Shows,85,,The Jersey,1999,,,lookup needed,editorial proposal
+345,Live-Action Shows,86,60.0,So Weird,1999,tt0169247,,existing protected,live export
+346,Live-Action Shows,87,61.0,Wishbone,1995,tt0112225,,existing protected,live export
+347,Live-Action Shows,88,62.0,"Eerie, Indiana",1991,tt0101088,,existing protected,live export
+348,Live-Action Shows,89,63.0,H2O: Just Add Water,2006,tt0491603,,existing protected,live export
+349,Live-Action Shows,90,,Mako Mermaids,2013,,,lookup needed,editorial proposal
+350,Live-Action Shows,91,64.0,My Babysitter's a Vampire,2011,tt1727434,,existing protected,live export
+351,Live-Action Shows,92,,The Haunted Hathaways,2013,,59268.0,identity candidate,TV Station candidate inventory
+352,Live-Action Shows,93,65.0,Percy Jackson and the Olympians,2023,tt12324366,,existing protected,live export
+353,Live-Action Shows,94,66.0,A Series of Unfortunate Events,2017,tt4834206,,existing protected,live export
+354,Live-Action Shows,95,,Goosebumps,2023,,157004.0,identity candidate,TV Station candidate inventory
+355,Live-Action Shows,96,67.0,Secrets of Sulphur Springs,2021,tt10329642,,existing protected,live export
+356,Live-Action Shows,97,68.0,The Baby-Sitters Club,2020,tt8690518,,existing protected,live export
+357,Live-Action Shows,98,69.0,The Mysterious Benedict Society,2021,tt11875316,,existing protected,live export
+358,Live-Action Shows,99,,The Spiderwick Chronicles,2024,,138492.0,identity candidate,TV Station candidate inventory
+359,Live-Action Shows,100,70.0,Just Add Magic,2016,tt3952746,,existing protected,live export
+360,Live-Action Shows,101,71.0,Julie and the Phantoms,2020,tt10183988,,existing protected,live export
+361,Live-Action Shows,102,72.0,Andi Mack,2017,tt5195114,,existing protected,live export
+362,Live-Action Shows,103,73.0,High School Musical: The Musical: The Series,2019,tt8510382,,existing protected,live export
+363,Live-Action Shows,104,74.0,The Worst Witch,2017,tt5721172,,existing protected,live export
+364,Live-Action Shows,105,75.0,The Bureau of Magical Things,2018,tt7153034,,existing protected,live export
+365,Live-Action Shows,106,,The Saddle Club,2001,,38848.0,identity candidate,TV Station candidate inventory
+366,Live-Action Shows,107,76.0,Legends of the Hidden Temple,1993,tt0310482,,existing protected,live export
+367,Live-Action Shows,108,77.0,Double Dare,1986,tt0125616,,existing protected,live export
+368,Live-Action Shows,109,78.0,Nickelodeon GUTS,1992,tt0210723,,existing protected,live export
+369,Live-Action Shows,110,,Figure It Out,1997,,4244.0,identity candidate,TV Station candidate inventory
+370,Live-Action Shows,111,,Wild & Crazy Kids,1990,,,lookup needed,editorial proposal
+371,Live-Action Shows,112,79.0,Beakman's World,1992,tt0106367,,existing protected,live export
+372,Live-Action Shows,113,,Zoom,1999,,,lookup needed,editorial proposal
+373,PreSchool Shows,1,1.0,Bluey,2018,tt7678620,,existing protected,live export
+374,PreSchool Shows,2,2.0,Paw Patrol,2013,tt3121722,,existing protected,live export
+375,PreSchool Shows,3,3.0,Rubble & Crew,2023,tt23858980,,existing protected,live export
+376,PreSchool Shows,4,4.0,Mickey Mouse Clubhouse,2006,tt0784896,,existing protected,live export
+377,PreSchool Shows,5,5.0,Mickey Mouse Clubhouse+,2025,tt28689687,,existing protected,live export
+378,PreSchool Shows,6,6.0,Mickey Mouse Funhouse,2021,tt13262134,,existing protected,live export
+379,PreSchool Shows,7,7.0,Micky Maus – kunterbunte Abenteuer,2019,tt11130978,,existing protected,live export
+380,PreSchool Shows,8,8.0,Sesame Street,1969,tt0063951,,existing protected,live export
+381,PreSchool Shows,9,9.0,Peppa Pig,2004,tt0426769,,existing protected,live export
+382,PreSchool Shows,10,10.0,Blue's Clues,1996,tt0163929,,existing protected,live export
+383,PreSchool Shows,11,11.0,Blue's Clues & You!,2019,tt9000424,,existing protected,live export
+384,PreSchool Shows,12,12.0,Dora the Explorer,2000,tt0235917,,existing protected,live export
+385,PreSchool Shows,13,13.0,DORA,2024,tt15387926,,existing protected,live export
+386,PreSchool Shows,14,14.0,"Go, Diego, Go!",2005,tt0423657,,existing protected,live export
+387,PreSchool Shows,15,,Dinosaur Train,2009,,30778.0,identity candidate,TV Station candidate inventory
+388,PreSchool Shows,16,15.0,Gabby's Dollhouse,2021,tt9165438,,existing protected,live export
+389,PreSchool Shows,17,16.0,Daniel Tiger's Neighborhood,2012,tt2014553,,existing protected,live export
+390,PreSchool Shows,18,17.0,Little Bear,1995,tt0245637,,existing protected,live export
+391,PreSchool Shows,19,18.0,Curious George,2006,tt0449545,,existing protected,live export
+392,PreSchool Shows,20,19.0,Barney and Friends,1992,tt0144701,,existing protected,live export
+393,PreSchool Shows,21,,Reading Rainbow,1983,,10048.0,identity candidate,TV Station candidate inventory
+394,PreSchool Shows,22,20.0,Teletubbies,1997,tt0142055,,existing protected,live export
+395,PreSchool Shows,23,21.0,Teletubbies,2022,tt22012456,,existing protected,live export
+396,PreSchool Shows,24,22.0,CoComelon,2020,tt12427840,,existing protected,live export
+397,PreSchool Shows,25,23.0,Baby Einstein Classics: Music Shorts,2000,tt7826974,,existing protected,live export
+398,PreSchool Shows,26,24.0,Blippi,2017,tt6594882,,existing protected,live export
+399,PreSchool Shows,27,25.0,The Wiggles,1998,tt0454656,,existing protected,live export
+400,PreSchool Shows,28,26.0,Bear in the Big Blue House,1997,tt0173664,,existing protected,live export
+401,PreSchool Shows,29,,The Big Comfy Couch,1992,,,lookup needed,editorial proposal
+402,PreSchool Shows,30,27.0,The Backyardigans,2004,tt0439349,,existing protected,live export
+403,PreSchool Shows,31,28.0,Bubble Guppies,2011,tt0965404,,existing protected,live export
+404,PreSchool Shows,32,29.0,The Wonder Pets!,2006,tt0775407,,existing protected,live export
+405,PreSchool Shows,33,30.0,Team Umizoomi,2010,tt1594381,,existing protected,live export
+406,PreSchool Shows,34,31.0,Max & Ruby,2002,tt0367367,,existing protected,live export
+407,PreSchool Shows,35,,Little Bill,1999,,6208.0,identity candidate,TV Station candidate inventory
+408,PreSchool Shows,36,32.0,Clifford the Big Red Dog,2000,tt0233041,,existing protected,live export
+409,PreSchool Shows,37,33.0,Franklin,1997,tt0203254,,existing protected,live export
+410,PreSchool Shows,38,,Clifford’s Puppy Days,2003,,3209.0,identity candidate,TV Station candidate inventory
+411,PreSchool Shows,39,34.0,Thomas the Tank Engine & Friends,1984,tt0086815,,existing protected,live export
+412,PreSchool Shows,40,35.0,Bob the Builder,1999,tt0262151,,existing protected,live export
+413,PreSchool Shows,41,,Thomas & Friends: All Engines Go!,2021,,138523.0,identity candidate,TV Station candidate inventory
+414,PreSchool Shows,42,36.0,Fireman Sam,1987,tt0329829,,existing protected,live export
+415,PreSchool Shows,43,37.0,Octonauts,2010,tt1710177,,existing protected,live export
+416,PreSchool Shows,44,38.0,Blaze and the Monster Machines,2014,tt4458594,,existing protected,live export
+417,PreSchool Shows,45,,Tayo the Little Bus,2010,,,lookup needed,editorial proposal
+418,PreSchool Shows,46,39.0,PJ Masks,2015,tt4148744,,existing protected,live export
+419,PreSchool Shows,47,40.0,Spidey and His Amazing Friends,2021,tt10862280,,existing protected,live export
+420,PreSchool Shows,48,41.0,SuperKitties,2023,tt19872934,,existing protected,live export
+421,PreSchool Shows,49,42.0,Doc McStuffins,2012,tt1710295,,existing protected,live export
+422,PreSchool Shows,50,43.0,Sofia the First,2013,tt2136138,,existing protected,live export
+423,PreSchool Shows,51,44.0,Jake and the Never Land Pirates,2011,tt1833403,,existing protected,live export
+424,PreSchool Shows,52,45.0,Handy Manny,2006,tt0451460,,existing protected,live export
+425,PreSchool Shows,53,46.0,Little Einsteins,2005,tt0756522,,existing protected,live export
+426,PreSchool Shows,54,47.0,The Berenstain Bears,2003,tt34475386,,existing protected,live export
+427,PreSchool Shows,55,,The Berenstain Bears,1985,,10318.0,identity candidate,TV Station candidate inventory
+428,PreSchool Shows,56,48.0,My Friends Tigger and Pooh,2007,tt0805905,,existing protected,live export
+429,PreSchool Shows,57,49.0,The New Adventures of Winnie the Pooh,1988,tt0165052,,existing protected,live export
+430,PreSchool Shows,58,50.0,The Book of Pooh,2001,tt0274240,,existing protected,live export
+431,PreSchool Shows,59,51.0,Special Agent Oso,2009,tt1124354,,existing protected,live export
+432,PreSchool Shows,60,52.0,The Lion Guard,2016,tt3793630,,existing protected,live export
+433,PreSchool Shows,61,53.0,Vampirina,2017,tt7010622,,existing protected,live export
+434,PreSchool Shows,62,54.0,Puppy Dog Pals,2017,tt6688750,,existing protected,live export
+435,PreSchool Shows,63,55.0,Fancy Nancy,2018,tt2229129,,existing protected,live export
+436,PreSchool Shows,64,56.0,Firebuds,2022,tt15788548,,existing protected,live export
+437,PreSchool Shows,65,57.0,Pupstruction,2023,tt19868830,,existing protected,live export
+438,PreSchool Shows,66,58.0,Strawberry Shortcake,2003,tt1190823,,existing protected,live export
+439,PreSchool Shows,67,59.0,Shimmer and Shine,2015,tt4494948,,existing protected,live export
+440,PreSchool Shows,68,60.0,"Ni Hao, Kai-Lan",2007,tt0934701,,existing protected,live export
+441,PreSchool Shows,69,,Wallykazam!,2014,,,lookup needed,editorial proposal
+442,PreSchool Shows,70,61.0,Yo Gabba Gabba!,2007,tt0877512,,existing protected,live export
+443,PreSchool Shows,71,,The Fresh Beat Band,2009,,30772.0,identity candidate,TV Station candidate inventory
+444,PreSchool Shows,72,62.0,Mister Rogers' Neighborhood,1968,tt0062588,,existing protected,live export
+445,PreSchool Shows,73,,Lamb Chop’s Play-Along,1992,,,lookup needed,editorial proposal
+446,PreSchool Shows,74,63.0,Numberblocks,2017,tt7978538,,existing protected,live export
+447,PreSchool Shows,75,64.0,Alphablocks,2010,tt6835380,,existing protected,live export
+448,PreSchool Shows,76,,StoryBots: Answer Time,2022,,213573.0,identity candidate,TV Station candidate inventory
+449,PreSchool Shows,77,65.0,WordWorld,2007,tt1097633,,existing protected,live export
+450,PreSchool Shows,78,66.0,Super WHY!,2007,tt1105469,,existing protected,live export
+451,PreSchool Shows,79,,Ask the StoryBots,2016,,70437.0,identity candidate,TV Station candidate inventory
+452,PreSchool Shows,80,,Between the Lions,2000,,4302.0,identity candidate,TV Station candidate inventory
+453,PreSchool Shows,81,67.0,Pocoyo,2005,tt0487849,,existing protected,live export
+454,PreSchool Shows,82,68.0,Pingu,1986,tt0100366,,existing protected,live export
+455,PreSchool Shows,83,69.0,Masha and the Bear,2009,tt1884856,,existing protected,live export
+456,PreSchool Shows,84,70.0,Puffin Rock,2015,tt3590338,,existing protected,live export
+457,PreSchool Shows,85,71.0,Tumble Leaf,2013,tt2948562,,existing protected,live export
+458,PreSchool Shows,86,72.0,Sarah & Duck,2013,tt3070014,,existing protected,live export
+459,PreSchool Shows,87,,Guess How Much I Love You,2012,,,lookup needed,editorial proposal
+460,PreSchool Shows,88,73.0,Trash Truck,2020,tt9288860,,existing protected,live export
+461,PreSchool Shows,89,74.0,Timmy Time,2009,tt1125758,,existing protected,live export
+462,PreSchool Shows,90,75.0,Kipper,1997,tt0260628,,existing protected,live export
+463,PreSchool Shows,91,,Rupert,1991,,9780.0,identity candidate,TV Station candidate inventory
+464,PreSchool Shows,92,76.0,Dragon Tales,1999,tt0243061,,existing protected,live export
+465,PreSchool Shows,93,77.0,Oswald,2001,tt0293734,,existing protected,live export
+466,PreSchool Shows,94,78.0,Maggie and the Ferocious Beast,2000,tt0262168,,existing protected,live export
+467,PreSchool Shows,95,79.0,Rolie Polie Olie,1998,tt0172049,,existing protected,live export
+468,PreSchool Shows,96,,PB&J Otter,1998,,4230.0,identity candidate,TV Station candidate inventory
+469,PreSchool Shows,97,,Stanley,2001,,4332.0,identity candidate,TV Station candidate inventory
+470,PreSchool Shows,98,80.0,Care Bears: Adventures in Care-a-lot,2007,tt1156752,,existing protected,live export
+471,PreSchool Shows,99,,Care Bears,1985,,,lookup needed,editorial proposal
+472,PreSchool Shows,100,81.0,Caillou,1998,tt0262153,,existing protected,live export
+473,PreSchool Shows,101,82.0,Charlie and Lola,2005,tt0487813,,existing protected,live export
+474,PreSchool Shows,102,83.0,Maisy,1999,tt1176301,,existing protected,live export
+475,PreSchool Shows,103,84.0,Llama Llama,2018,tt4781350,,existing protected,live export
+476,PreSchool Shows,104,85.0,Pete the Cat,2017,tt6148744,,existing protected,live export
+477,PreSchool Shows,105,,The Busy World of Richard Scarry,1994,,6460.0,identity candidate,TV Station candidate inventory
+478,PreSchool Shows,106,,Busytown Mysteries,2007,,8129.0,identity candidate,TV Station candidate inventory
+479,PreSchool Shows,107,,"Sagwa, the Chinese Siamese Cat",2001,,35104.0,identity candidate,TV Station candidate inventory
+480,PreSchool Shows,108,,The Koala Brothers,2003,,13871.0,identity candidate,TV Station candidate inventory
+481,PreSchool Shows,109,,The Save-Ums!,2003,,15245.0,identity candidate,TV Station candidate inventory
+482,PreSchool Shows,110,,Oobi,2000,,12502.0,identity candidate,TV Station candidate inventory
+483,PreSchool Shows,111,,Jelly Jamm,2011,,,lookup needed,editorial proposal
+484,PreSchool Shows,112,,Rosie’s Rules,2022,,211185.0,identity candidate,TV Station candidate inventory
+485,PreSchool Shows,113,,Donkey Hodie,2021,,,lookup needed,editorial proposal
+486,PreSchool Shows,114,,Work It Out Wombats!,2023,,206935.0,identity candidate,TV Station candidate inventory
+487,PreSchool Shows,115,,Carl the Collector,2024,,,lookup needed,editorial proposal
