@@ -1,0 +1,35 @@
+name: Saturday Recess TEST
+on:
+  push:
+    paths:
+      - 'build_recess.py'
+      - 'data/**'
+      - '.github/workflows/recess-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: recess-test
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source and inputs
+        run: |
+          python -m py_compile build_recess.py
+          python -c "import build_recess as b; print({k:len(v) for k,v in b.load().items()})"
+      - name: Build isolated test catalogs
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python build_recess.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: saturday-recess-test
+          path: build/
+          if-no-files-found: error
