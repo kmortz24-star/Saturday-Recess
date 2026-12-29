@@ -149,6 +149,46 @@ def discover(known):
             if x and 16 in x['genres'] and 10751 in x['genres']:
                 result.append(x);known.add(m['id'])
     return sorted(result,key=lambda x:(x['score']*math.log1p(x['votes']),x['release_date']),reverse=True)
+# Discovery is deliberately conservative: preserve hand-curated positions.
+# Scan the wider inventory automatically, rank independently by category,
+# and retain borderline candidates in a review queue rather than guessing.
+def catalog_candidates(catalogs):
+    known={c:{x['tmdb_id'] for x in rs} for c,rs in catalogs.items()}
+    lanes=[
+      ('Classic Animated Movies','movie',{'with_genres':'16,10751','primary_release_date_lte':'2000-12-31','vote_count_gte':100,'vote_average_gte':6}),
+      ('Modern Animated Movies','movie',{'with_genres':'16,10751','primary_release_date_gte':'2001-01-01','vote_count_gte':200,'vote_average_gte':6}),
+      ('Family Favorites','movie',{'with_genres':'10751','without_genres':'16,27,99','vote_count_gte':250,'vote_average_gte':6}),
+      ('Saturday Cartoons','series',{'with_genres':'16,10762|10751','without_genres':'10768','vote_count_gte':25,'vote_average_gte':6}),
+      ('Superhero Cartoons','series',{'with_genres':'16,10759','vote_count_gte':25,'vote_average_gte':6}),
+      ('Live-Action Shows','series',{'with_genres':'10762|10751','without_genres':'16,10764,10763,99','vote_count_gte':30,'vote_average_gte':6}),
+      ('PreSchool Shows','series',{'with_genres':'10762','vote_count_gte':10,'vote_average_gte':5.5}),
+    ]
+    # Holiday relevance is keyword-driven, not inferred from a generic family tag.
+    for c,term in [('Christmas','christmas'),('Halloween','halloween')]:
+        kw=api('search/keyword',query=term).get('results',[])
+        exact=[str(k['id']) for k in kw if k['name'].lower()==term]
+        if exact:lanes.append((c,'movie',{'with_genres':'10751','with_keywords':'|'.join(exact),'vote_count_gte':25,'vote_average_gte':5.5}))
+    queue=[]
+    for cat,kind,criteria in lanes:
+        endpoint='movie' if kind=='movie' else 'tv'
+        date_key='primary_release_date_lte' if kind=='movie' else 'first_air_date_lte'
+        params={date_key:TODAY.isoformat(),'sort_by':'vote_count.desc','include_adult':'false','with_original_language':'en',**criteria}
+        seen=set()
+        for page in range(1,4):
+            for m in api('discover/'+endpoint,**params,page=page).get('results',[]):
+                mid=m.get('id');dt=dateof(m,kind)
+                if not mid or mid in seen or mid in known[cat] or (kind=='movie' and mid in BLOCK_TMDB) or not dt or dt>TODAY.isoformat():continue
+                seen.add(mid)
+                title=name(m,kind)
+                if not title or norm(title)=='turningred':continue
+                if cat in ORDER[:3] and any(mid in known[c] for c in ORDER[:3]):continue
+                # The rank score is editorial guidance, not an override of existing ranks.
+                votes=m.get('vote_count',0); rating=m.get('vote_average',0)
+                score=rating*math.log1p(votes)
+                if cat=='Classic Animated Movies':score+=min(2.0,max(0,TODAY.year-int(dt[:4]))/25)
+                if cat in ('Saturday Cartoons','Live-Action Shows'):score+=min(1.5,max(0,TODAY.year-int(dt[:4]))/30)
+                queue.append({'catalog':cat,'type':kind,'tmdb_id':mid,'title':title,'year':dt[:4],'score':round(score,3),'tmdb_vote_average':rating,'votes':votes,'status':'review required: audience/theme/identity'})
+    return sorted(queue,key=lambda x:(ORDER.index(x['catalog']),-x['score'],x['tmdb_id']))
 def slug(s):return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
 def dump(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -198,6 +238,8 @@ def main():
     for cat in ('Family Favorites','Halloween'):
         for id in ('tt0267913','tt0331632'):
             if id not in seen[cat]:audit.append({'catalog':cat,'id':id,'reason':'protected crossover needs resolution'})
+    queue=catalog_candidates(catalogs)
+    dump(OUT/'discovery-review.json',queue)
     entries=[];root=OUT/'test'
     for cat in ORDER:
         kind='series' if cat in SERIES else 'movie'
@@ -208,6 +250,6 @@ def main():
         for skip in range(0,len(metas)+100,100):dump(dest/('skip='+str(skip)+'.json'),{'metas':metas[skip:skip+100]})
         dump(OUT/'review'/ (catalog_id+'.json'),{'metas':metas})
     dump(root/'manifest.json',{'id':'com.kevin.saturdayrecess.test','version':'1.0.1','name':'Saturday Recess TEST','description':'Reviewed family movie and television catalogs','types':['movie','series'],'resources':['catalog'],'catalogs':entries,'idPrefixes':['tt']})
-    report={'date':TODAY.isoformat(),'input_counts':{k:len(v) for k,v in rows.items()},'output_counts':{k:len(v) for k,v in catalogs.items()},'audit_reasons':dict(Counter(x['reason'] for x in audit)),'discovery_count':len(additions),'notes':['Test build only. Curated ranking order retained among resolved items; Newer Animated uses deterministic recency and recognition. Unresolved items are held, not removed from source.','Automatic long-term curated admission remains review-only; initial discovery is restricted to recent animation.','No IMDb ratings synthesized from TMDB scores.']}
+    report={'date':TODAY.isoformat(),'input_counts':{k:len(v) for k,v in rows.items()},'output_counts':{k:len(v) for k,v in catalogs.items()},'audit_reasons':dict(Counter(x['reason'] for x in audit)),'discovery_count':len(additions),'curated_discovery_candidates':len(queue),'notes':['Test build only. Curated ranking order retained among resolved items; Newer Animated uses deterministic recency and recognition. Unresolved items are held, not removed from source.','Curated category discovery runs automatically with scored review queues; only recent animation is auto-admitted until curated audience/theme checks are approved.','No IMDb ratings synthesized from TMDB scores.']}
     dump(OUT/'audit.json',audit);dump(OUT/'report.json',report);print(json.dumps(report,indent=2))
 if __name__=='__main__':main()
