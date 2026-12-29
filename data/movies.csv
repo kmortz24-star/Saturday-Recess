@@ -1,0 +1,597 @@
+category,proposed_rank,original_rank,title,year,imdb_id,status
+Classic Animated Movies,1,1.0,The Lion King,1994,tt0110357,existing
+Classic Animated Movies,2,2.0,The Lion King II: Simba's Pride,1998,tt0120131,existing
+Classic Animated Movies,3,3.0,The Lion King 1½,2004,tt0318403,existing
+Classic Animated Movies,4,4.0,Beauty and the Beast,1991,tt0101414,existing
+Classic Animated Movies,5,5.0,The Little Mermaid,1989,tt0097757,existing
+Classic Animated Movies,6,,The Little Mermaid II: Return to the Sea,2000,tt0240684,pilot3 editorial addition
+Classic Animated Movies,7,,The Little Mermaid: Ariel's Beginning,2008,tt0969647,pilot3 editorial addition
+Classic Animated Movies,8,6.0,Snow White and the Seven Dwarfs,1938,tt0029583,existing
+Classic Animated Movies,9,7.0,Aladdin,1992,tt0103639,existing
+Classic Animated Movies,10,8.0,The Return of Jafar,1994,tt0107952,existing
+Classic Animated Movies,11,9.0,Aladdin and the King of Thieves,1996,tt0115491,existing
+Classic Animated Movies,12,10.0,One Hundred and One Dalmatians,1961,tt0055254,existing
+Classic Animated Movies,13,,101 Dalmatians II: Patch's London Adventure,2003,tt0324941,pilot3 editorial addition
+Classic Animated Movies,14,11.0,The Jungle Book,1967,tt0061852,existing
+Classic Animated Movies,15,,The Jungle Book 2,2003,tt0283426,pilot3 editorial addition
+Classic Animated Movies,16,12.0,Cinderella,1950,tt0042332,existing
+Classic Animated Movies,17,,Cinderella II: Dreams Come True,2002,tt0291082,pilot3 editorial addition
+Classic Animated Movies,18,,Cinderella III: A Twist in Time,2007,tt0465940,pilot3 editorial addition
+Classic Animated Movies,19,13.0,Mulan,1998,tt0120762,existing
+Classic Animated Movies,20,,Mulan II,2004,tt0279967,pilot2_addition
+Classic Animated Movies,21,14.0,Toy Story,1995,tt0114709,existing
+Classic Animated Movies,22,15.0,Toy Story 2,1999,tt0120363,existing
+Classic Animated Movies,23,16.0,Toy Story 3,2010,tt0435761,existing
+Classic Animated Movies,24,17.0,Toy Story 4,2019,tt1979376,existing
+Classic Animated Movies,25,18.0,Hercules,1997,tt0119282,existing
+Classic Animated Movies,26,19.0,A Goofy Movie,1995,tt0113198,existing
+Classic Animated Movies,27,20.0,A Bug's Life,1998,tt0120623,existing
+Classic Animated Movies,28,,Who Framed Roger Rabbit,1988,tt0096438,proposed addition
+Classic Animated Movies,29,21.0,The Aristocats,1970,tt0065421,existing
+Classic Animated Movies,30,22.0,Alice in Wonderland,1951,tt0043274,existing
+Classic Animated Movies,31,23.0,The Rescuers,1977,tt0076618,existing
+Classic Animated Movies,32,24.0,The Rescuers Down Under,1990,tt0100477,existing
+Classic Animated Movies,33,25.0,The Sword in the Stone,1963,tt0057546,existing
+Classic Animated Movies,34,26.0,We're Back! A Dinosaur's Story,1993,tt0108526,existing
+Classic Animated Movies,35,27.0,The Land Before Time,1988,tt0095489,existing
+Classic Animated Movies,36,,The Land Before Time II: The Great Valley Adventure,1994,tt0110300,pilot2_addition
+Classic Animated Movies,37,28.0,All Dogs Go to Heaven,1989,tt0096787,existing
+Classic Animated Movies,38,29.0,Pinocchio,1940,tt0032910,existing
+Classic Animated Movies,39,30.0,Bambi,1942,tt0034492,existing
+Classic Animated Movies,40,,Bambi II,2006,tt0447854,pilot3 editorial addition
+Classic Animated Movies,41,31.0,Peter Pan,1953,tt0046183,existing
+Classic Animated Movies,42,,Return to Never Land,2002,tt0280030,pilot3 editorial addition
+Classic Animated Movies,43,32.0,Dumbo,1941,tt0033563,existing
+Classic Animated Movies,44,33.0,Pocahontas,1995,tt0114148,existing
+Classic Animated Movies,45,34.0,Tarzan,1999,tt0120855,existing
+Classic Animated Movies,46,,Tarzan II,2005,tt0437503,pilot3 editorial addition
+Classic Animated Movies,47,35.0,The Fox and the Hound,1981,tt0082406,existing
+Classic Animated Movies,48,36.0,Lilo & Stitch,2002,tt0275847,existing
+Classic Animated Movies,49,,Lilo & Stitch 2: Stitch Has a Glitch,2005,tt0457993,pilot2_addition
+Classic Animated Movies,50,,Leroy & Stitch,2006,tt0486761,pilot2_addition
+Classic Animated Movies,51,37.0,Robin Hood,1973,tt0070608,existing
+Classic Animated Movies,52,38.0,Anastasia,1997,tt0118617,existing
+Classic Animated Movies,53,39.0,The Brave Little Toaster,1987,tt0092695,existing
+Classic Animated Movies,54,40.0,Chicken Run,2000,tt0120630,existing
+Classic Animated Movies,55,,Chicken Run: Dawn of the Nugget,2023,tt8337264,pilot2_addition
+Classic Animated Movies,56,41.0,Rock-A-Doodle,1991,tt0102802,existing
+Classic Animated Movies,57,42.0,The Emperor's New Groove,2000,tt0120917,existing
+Classic Animated Movies,58,,Kronk's New Groove,2005,tt0401398,pilot3 editorial addition
+Classic Animated Movies,59,43.0,Lady and the Tramp,1955,tt0048280,existing
+Classic Animated Movies,60,,Lady and the Tramp II: Scamp's Adventure,2001,tt0249677,pilot3 editorial addition
+Classic Animated Movies,61,44.0,Sleeping Beauty,1959,tt0053285,existing
+Classic Animated Movies,62,45.0,An Extremely Goofy Movie,2000,tt0208185,existing
+Classic Animated Movies,63,46.0,Fantasia,1940,tt0032455,existing
+Classic Animated Movies,64,47.0,The Princess and the Frog,2009,tt0780521,existing
+Classic Animated Movies,65,48.0,Fantasia 2000,2000,tt0120910,existing
+Classic Animated Movies,66,49.0,Oliver & Company,1988,tt0095776,existing
+Classic Animated Movies,67,50.0,The Great Mouse Detective,1986,tt0091149,existing
+Classic Animated Movies,68,51.0,The Hunchback of Notre Dame,1996,tt0116583,existing
+Classic Animated Movies,69,52.0,The Iron Giant,1999,tt0129167,existing
+Classic Animated Movies,70,,James and the Giant Peach,1996,tt0116683,pilot2_addition
+Classic Animated Movies,71,53.0,The Three Caballeros,1944,tt0038166,existing
+Classic Animated Movies,72,54.0,The Black Cauldron,1985,tt0088814,existing
+Classic Animated Movies,73,55.0,Balto,1995,tt0112453,existing
+Classic Animated Movies,74,,Balto: Wolf Quest,2002,tt0281634,pilot2_addition
+Classic Animated Movies,75,,Balto III: Wings of Change,2004,tt0423849,pilot2_addition
+Classic Animated Movies,76,56.0,The Many Adventures of Winnie the Pooh,1977,tt0076363,existing
+Classic Animated Movies,77,57.0,An American Tail,1986,tt0090633,existing
+Classic Animated Movies,78,58.0,An American Tail: Fievel Goes West,1991,tt0101329,existing
+Classic Animated Movies,79,59.0,The Prince of Egypt,1998,tt0120794,existing
+Classic Animated Movies,80,60.0,Spirit: Stallion of the Cimarron,2002,tt0166813,existing
+Classic Animated Movies,81,61.0,Wallace & Gromit: The Curse of the Were-Rabbit,2005,tt0312004,existing
+Classic Animated Movies,82,62.0,A Boy Named Charlie Brown,1969,tt0064107,existing
+Classic Animated Movies,83,63.0,"Snoopy, Come Home",1972,tt0069289,existing
+Classic Animated Movies,84,64.0,"Race for Your Life, Charlie Brown",1977,tt0076591,existing
+Classic Animated Movies,85,65.0,"Bon Voyage, Charlie Brown (and Don't Come Back!)",1980,tt0080461,existing
+Classic Animated Movies,86,66.0,The Peanuts Movie,2015,tt2452042,existing
+Classic Animated Movies,87,67.0,The Rugrats Movie,1998,tt0134067,existing
+Classic Animated Movies,88,68.0,Rugrats in Paris: The Movie,2000,tt0213203,existing
+Classic Animated Movies,89,69.0,The Road to El Dorado,2000,tt0138749,existing
+Classic Animated Movies,90,70.0,Treasure Planet,2002,tt0133240,existing
+Classic Animated Movies,91,71.0,Atlantis: The Lost Empire,2001,tt0230011,existing
+Classic Animated Movies,92,,Atlantis: Milo's Return,2003,tt0344864,pilot2_addition
+Classic Animated Movies,93,72.0,FernGully: The Last Rainforest,1992,tt0104254,existing
+Classic Animated Movies,94,73.0,Dinosaur,2000,tt0130623,existing
+Classic Animated Movies,95,74.0,Antz,1998,tt0120587,existing
+Classic Animated Movies,96,75.0,Brother Bear,2003,tt0328880,existing
+Classic Animated Movies,97,,Brother Bear 2,2006,tt0465925,pilot2_addition
+Classic Animated Movies,98,76.0,The Transformers: The Movie,1986,tt0092106,existing
+Classic Animated Movies,99,77.0,The Secret of NIMH,1982,tt0084649,existing
+Classic Animated Movies,100,78.0,The Last Unicorn,1982,tt0084237,existing
+Classic Animated Movies,101,79.0,Cats Don't Dance,1997,tt0118829,existing
+Classic Animated Movies,102,80.0,Charlotte's Web,1973,tt0070016,existing
+Classic Animated Movies,103,81.0,The Chipmunk Adventure,1987,tt0092752,existing
+Classic Animated Movies,104,82.0,Thumbelina,1994,tt0111419,existing
+Classic Animated Movies,105,83.0,The Swan Princess,1994,tt0111333,existing
+Classic Animated Movies,106,84.0,Quest for Camelot,1998,tt0120800,existing
+Classic Animated Movies,107,85.0,The Flight of Dragons,1982,tt0083951,existing
+Classic Animated Movies,108,86.0,Sinbad: Legend of the Seven Seas,2003,tt0165982,existing
+Classic Animated Movies,109,87.0,Once Upon a Forest,1993,tt0107745,existing
+Classic Animated Movies,110,88.0,The Adventures of Ichabod and Mr. Toad,1949,tt0041094,existing
+Classic Animated Movies,111,89.0,DuckTales: The Movie - Treasure of the Lost Lamp,1990,tt0099472,existing
+Classic Animated Movies,112,,Home on the Range,2004,tt0299172,pilot2_addition
+Classic Animated Movies,113,,The Tigger Movie,2000,tt0220099,pilot2_addition
+Classic Animated Movies,114,,Pokémon: The First Movie,1998,tt0190641,pilot2_addition
+Classic Animated Movies,115,,Joseph: King of Dreams,2000,tt0264734,pilot3 editorial addition
+Classic Animated Movies,116,,"Mickey, Donald, Goofy: The Three Musketeers",2004,tt0371823,pilot3 editorial addition
+Classic Animated Movies,117,,Tom and Jerry: The Movie,1992,tt0105616,pilot3 editorial addition
+Classic Animated Movies,118,,Pooh's Grand Adventure: The Search for Christopher Robin,1997,tt0119918,pilot3 editorial addition
+Classic Animated Movies,119,,Pooh's Heffalump Movie,2005,tt0407121,pilot3 editorial addition
+Classic Animated Movies,120,,Barbie in the Nutcracker,2001,tt0288441,pilot3 editorial addition
+Classic Animated Movies,121,,Barbie as Rapunzel,2002,tt0313255,pilot3 editorial addition
+Classic Animated Movies,122,,Barbie of Swan Lake,2003,tt0383206,pilot3 editorial addition
+Classic Animated Movies,123,,Piglet's Big Movie,2003,tt0323642,pilot3 editorial addition
+Modern Animated Movies,1,1.0,Shrek,2001,tt0126029,existing
+Modern Animated Movies,2,2.0,Shrek 2,2004,tt0298148,existing
+Modern Animated Movies,3,3.0,Shrek the Third,2007,tt0413267,existing
+Modern Animated Movies,4,4.0,Shrek Forever After,2010,tt0892791,existing
+Modern Animated Movies,5,5.0,Puss in Boots,2011,tt0448694,existing
+Modern Animated Movies,6,6.0,Puss in Boots: The Last Wish,2022,tt3915174,existing
+Modern Animated Movies,7,7.0,Despicable Me,2010,tt1323594,existing
+Modern Animated Movies,8,8.0,Despicable Me 2,2013,tt1690953,existing
+Modern Animated Movies,9,9.0,Minions,2015,tt2293640,existing
+Modern Animated Movies,10,10.0,Despicable Me 3,2017,tt3469046,existing
+Modern Animated Movies,11,11.0,Minions: The Rise of Gru,2022,tt5113044,existing
+Modern Animated Movies,12,12.0,Despicable Me 4,2024,tt7510222,existing
+Modern Animated Movies,13,,WALL·E,2008,tt0910970,proposed addition
+Modern Animated Movies,14,,Inside Out,2015,tt2096673,proposed addition
+Modern Animated Movies,15,,Inside Out 2,2024,tt22022452,pilot2_addition
+Modern Animated Movies,16,13.0,Frozen,2013,tt2294629,existing
+Modern Animated Movies,17,14.0,Frozen II,2019,tt4520988,existing
+Modern Animated Movies,18,,Zootopia,2016,tt2948356,proposed addition
+Modern Animated Movies,19,,Zootopia 2,2025,tt26443597,pilot2_addition
+Modern Animated Movies,20,,Big Hero 6,2014,tt2245084,proposed addition
+Modern Animated Movies,21,,Up,2009,tt1049413,proposed addition
+Modern Animated Movies,22,15.0,Finding Nemo,2003,tt0266543,existing
+Modern Animated Movies,23,16.0,Finding Dory,2016,tt2277860,existing
+Modern Animated Movies,24,17.0,The Incredibles,2004,tt0317705,existing
+Modern Animated Movies,25,18.0,Incredibles 2,2018,tt3606756,existing
+Modern Animated Movies,26,,Spider-Man: Into the Spider-Verse,2018,tt4633694,proposed addition
+Modern Animated Movies,27,,Spider-Man: Across the Spider-Verse,2023,tt9362722,pilot2_addition
+Modern Animated Movies,28,,KPop Demon Hunters,2025,tt14205554,pilot2_addition
+Modern Animated Movies,29,,Encanto,2021,tt2953050,pilot2_addition
+Modern Animated Movies,30,,Coco,2017,tt2380307,pilot2_addition
+Modern Animated Movies,31,,The Wild Robot,2024,tt29623480,pilot2_addition
+Modern Animated Movies,32,,The Super Mario Bros. Movie,2023,tt6718170,pilot2_addition
+Modern Animated Movies,33,19.0,"Monsters, Inc.",2001,tt0198781,existing
+Modern Animated Movies,34,20.0,Monsters University,2013,tt1453405,existing
+Modern Animated Movies,35,21.0,How to Train Your Dragon,2010,tt0892769,existing
+Modern Animated Movies,36,22.0,How to Train Your Dragon 2,2014,tt1646971,existing
+Modern Animated Movies,37,23.0,How to Train Your Dragon: The Hidden World,2019,tt2386490,existing
+Modern Animated Movies,38,24.0,Ice Age,2002,tt0268380,existing
+Modern Animated Movies,39,25.0,Ice Age: The Meltdown,2006,tt0438097,existing
+Modern Animated Movies,40,26.0,Ice Age: Dawn of the Dinosaurs,2009,tt1080016,existing
+Modern Animated Movies,41,27.0,Ice Age: Continental Drift,2012,tt1667889,existing
+Modern Animated Movies,42,28.0,Ice Age: Collision Course,2016,tt3416828,existing
+Modern Animated Movies,43,29.0,Cars,2006,tt0317219,existing
+Modern Animated Movies,44,,Cars 2,2011,tt1216475,proposed addition
+Modern Animated Movies,45,30.0,Cars 3,2017,tt3606752,existing
+Modern Animated Movies,46,,Planes,2013,tt1691917,pilot3 editorial addition
+Modern Animated Movies,47,,Planes: Fire & Rescue,2014,tt2980706,pilot3 editorial addition
+Modern Animated Movies,48,31.0,Madagascar,2005,tt0351283,existing
+Modern Animated Movies,49,32.0,Madagascar: Escape 2 Africa,2008,tt0479952,existing
+Modern Animated Movies,50,33.0,Madagascar 3: Europe's Most Wanted,2012,tt1277953,existing
+Modern Animated Movies,51,34.0,Penguins of Madagascar,2014,tt1911658,existing
+Modern Animated Movies,52,35.0,Moana,2016,tt3521164,existing
+Modern Animated Movies,53,,Moana 2,2024,tt13622970,pilot2_addition
+Modern Animated Movies,54,36.0,Wreck-It Ralph,2012,tt1772341,existing
+Modern Animated Movies,55,37.0,Ralph Breaks the Internet,2018,tt5848272,existing
+Modern Animated Movies,56,38.0,Ratatouille,2007,tt0382932,existing
+Modern Animated Movies,57,39.0,Tangled,2010,tt0398286,existing
+Modern Animated Movies,58,40.0,The Lego Movie,2014,tt1490017,existing
+Modern Animated Movies,59,41.0,The Lego Batman Movie,2017,tt4116284,existing
+Modern Animated Movies,60,42.0,The Lego Ninjago Movie,2017,tt3014284,existing
+Modern Animated Movies,61,43.0,The Lego Movie 2: The Second Part,2019,tt3513498,existing
+Modern Animated Movies,62,44.0,Storks,2016,tt4624424,existing
+Modern Animated Movies,63,45.0,Home,2015,tt2224026,existing
+Modern Animated Movies,64,46.0,Sing,2016,tt3470600,existing
+Modern Animated Movies,65,,Sing 2,2021,tt6467266,pilot2_addition
+Modern Animated Movies,66,47.0,The Secret Life of Pets,2016,tt2709768,existing
+Modern Animated Movies,67,48.0,The Secret Life of Pets 2,2019,tt5113040,existing
+Modern Animated Movies,68,49.0,Trolls,2016,tt1679335,existing
+Modern Animated Movies,69,50.0,Trolls World Tour,2020,tt6587640,existing
+Modern Animated Movies,70,,Trolls Band Together,2023,tt14362112,pilot2_addition
+Modern Animated Movies,71,51.0,Hotel Transylvania,2012,tt0837562,existing
+Modern Animated Movies,72,52.0,Hotel Transylvania 2,2015,tt2510894,existing
+Modern Animated Movies,73,53.0,Hotel Transylvania 3: Summer Vacation,2018,tt5220122,existing
+Modern Animated Movies,74,,Hotel Transylvania: Transformania,2022,tt9848626,pilot2_addition
+Modern Animated Movies,75,54.0,Cloudy with a Chance of Meatballs,2009,tt0844471,existing
+Modern Animated Movies,76,55.0,Cloudy with a Chance of Meatballs 2,2013,tt1985966,existing
+Modern Animated Movies,77,56.0,Rango,2011,tt1192628,existing
+Modern Animated Movies,78,,The Mitchells vs. the Machines,2021,tt7979580,pilot2_addition
+Modern Animated Movies,79,,Luca,2021,tt12801262,pilot2_addition
+Modern Animated Movies,80,,Elemental,2023,tt15789038,pilot2_addition
+Modern Animated Movies,81,,Raya and the Last Dragon,2021,tt5109280,pilot2_addition
+Modern Animated Movies,82,57.0,The Croods,2013,tt0481499,existing
+Modern Animated Movies,83,58.0,The Croods: A New Age,2020,tt2850386,existing
+Modern Animated Movies,84,,The Bad Guys,2022,tt8115900,pilot2_addition
+Modern Animated Movies,85,,The Bad Guys 2,2025,tt30017619,pilot2_addition
+Modern Animated Movies,86,59.0,Hoodwinked!,2005,tt0443536,existing
+Modern Animated Movies,87,60.0,Rio,2011,tt1436562,existing
+Modern Animated Movies,88,61.0,Rio 2,2014,tt2357291,existing
+Modern Animated Movies,89,62.0,The Lorax,2012,tt1482459,existing
+Modern Animated Movies,90,63.0,The SpongeBob SquarePants Movie,2004,tt0345950,existing
+Modern Animated Movies,91,64.0,The SpongeBob Movie: Sponge Out of Water,2015,tt2279373,existing
+Modern Animated Movies,92,65.0,The SpongeBob Movie: Sponge on the Run,2020,tt4823776,existing
+Modern Animated Movies,93,,The Angry Birds Movie,2016,tt1985949,proposed addition
+Modern Animated Movies,94,66.0,The Angry Birds Movie 2,2019,tt6095472,existing
+Modern Animated Movies,95,67.0,The Boss Baby,2017,tt3874544,existing
+Modern Animated Movies,96,,The Boss Baby: Family Business,2021,tt6932874,pilot2_addition
+Modern Animated Movies,97,68.0,Scoob!,2020,tt3152592,existing
+Modern Animated Movies,98,69.0,Horton Hears a Who!,2008,tt0451079,existing
+Modern Animated Movies,99,70.0,Gnomeo & Juliet,2011,tt0377981,existing
+Modern Animated Movies,100,,Tinker Bell,2008,tt0823671,proposed addition
+Modern Animated Movies,101,,Secret of the Wings,2012,tt1217213,proposed addition
+Modern Animated Movies,102,,Tinker Bell and the Pirate Fairy,2014,tt2483260,proposed addition
+Modern Animated Movies,103,,Tinker Bell and the Legend of the NeverBeast,2014,tt3120408,proposed addition
+Modern Animated Movies,104,71.0,Turbo,2013,tt1860353,existing
+Modern Animated Movies,105,72.0,Captain Underpants: The First Epic Movie,2017,tt2091256,existing
+Modern Animated Movies,106,73.0,Epic,2013,tt0848537,existing
+Modern Animated Movies,107,74.0,Robots,2005,tt0358082,existing
+Modern Animated Movies,108,75.0,Ferdinand,2017,tt3411444,existing
+Modern Animated Movies,109,76.0,Teen Titans Go! To the Movies,2018,tt7424200,existing
+Modern Animated Movies,110,77.0,Over the Hedge,2006,tt0327084,existing
+Modern Animated Movies,111,78.0,Open Season,2006,tt0400717,existing
+Modern Animated Movies,112,79.0,Open Season 2,2008,tt1107365,existing
+Modern Animated Movies,113,80.0,The Simpsons Movie,2007,tt0462538,existing
+Modern Animated Movies,114,81.0,Kung Fu Panda,2008,tt0441773,existing
+Modern Animated Movies,115,82.0,Kung Fu Panda 2,2011,tt1302011,existing
+Modern Animated Movies,116,83.0,Kung Fu Panda 3,2016,tt2267968,existing
+Modern Animated Movies,117,,Kung Fu Panda 4,2024,tt21692408,pilot2_addition
+Modern Animated Movies,118,84.0,Happy Feet,2006,tt0366548,existing
+Modern Animated Movies,119,85.0,Happy Feet Two,2011,tt1402488,existing
+Modern Animated Movies,120,86.0,The Adventures of Tintin,2011,tt0983193,existing
+Modern Animated Movies,121,87.0,Legend of the Guardians: The Owls of Ga'Hoole,2010,tt1219342,existing
+Modern Animated Movies,122,88.0,The Addams Family,2019,tt1620981,existing
+Modern Animated Movies,123,,The Addams Family 2,2021,tt11125620,pilot2_addition
+Modern Animated Movies,124,89.0,Flushed Away,2006,tt0424095,existing
+Modern Animated Movies,125,90.0,Barnyard,2006,tt0414853,existing
+Modern Animated Movies,126,91.0,Jimmy Neutron: Boy Genius,2001,tt0268397,existing
+Modern Animated Movies,127,92.0,Bee Movie,2007,tt0389790,existing
+Modern Animated Movies,128,93.0,Shark Tale,2004,tt0307453,existing
+Modern Animated Movies,129,94.0,Megamind,2010,tt1001526,existing
+Modern Animated Movies,130,,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,tt8589698,pilot2_addition
+Modern Animated Movies,131,,The Garfield Movie,2024,tt5779228,pilot2_addition
+Modern Animated Movies,132,,The Nut Job,2014,tt1821658,pilot2_addition
+Modern Animated Movies,133,,Migration,2023,tt6495056,pilot2_addition
+Modern Animated Movies,134,,Leo,2023,tt5755238,pilot2_addition
+Modern Animated Movies,135,,Meet the Robinsons,2007,tt0396555,proposed addition
+Modern Animated Movies,136,95.0,The Polar Express,2004,tt0338348,existing
+Modern Animated Movies,137,96.0,Monster House,2006,tt0385880,existing
+Modern Animated Movies,138,97.0,Corpse Bride,2005,tt0121164,existing
+Modern Animated Movies,139,98.0,The Book of Life,2014,tt2262227,existing
+Modern Animated Movies,140,99.0,Brave,2012,tt1217209,existing
+Modern Animated Movies,141,100.0,Monsters vs Aliens,2009,tt0892782,existing
+Modern Animated Movies,142,101.0,Soul,2020,tt2948372,existing
+Modern Animated Movies,143,102.0,Onward,2020,tt7146812,existing
+Modern Animated Movies,144,103.0,The Good Dinosaur,2015,tt1979388,existing
+Modern Animated Movies,145,104.0,Klaus,2019,tt4729430,existing
+Modern Animated Movies,146,105.0,The Little Prince,2015,tt1754656,existing
+Modern Animated Movies,147,106.0,Shaun the Sheep Movie,2015,tt2872750,existing
+Modern Animated Movies,148,107.0,A Shaun the Sheep Movie: Farmageddon,2019,tt6193408,existing
+Modern Animated Movies,149,108.0,Smurfs: The Lost Village,2017,tt2398241,existing
+Modern Animated Movies,150,109.0,Mr. Peabody & Sherman,2014,tt0864835,existing
+Modern Animated Movies,151,110.0,Rise of the Guardians,2012,tt1446192,existing
+Modern Animated Movies,152,111.0,Abominable,2019,tt6324278,existing
+Modern Animated Movies,153,112.0,Surf's Up,2007,tt0423294,existing
+Modern Animated Movies,154,113.0,The Pirates! In an Adventure with Scientists!,2012,tt1430626,existing
+Modern Animated Movies,155,114.0,The Powerpuff Girls Movie,2002,tt0289408,existing
+Modern Animated Movies,156,115.0,The Ant Bully,2006,tt0429589,existing
+Modern Animated Movies,157,116.0,The Willoughbys,2020,tt5206260,existing
+Modern Animated Movies,158,117.0,Ballerina,2016,tt2261287,existing
+Modern Animated Movies,159,118.0,Chicken Little,2005,tt0371606,existing
+Modern Animated Movies,160,119.0,Bolt,2008,tt0397892,existing
+Modern Animated Movies,161,120.0,Spies in Disguise,2019,tt5814534,existing
+Modern Animated Movies,162,121.0,Next Gen,2018,tt7133686,existing
+Modern Animated Movies,163,122.0,Smallfoot,2018,tt6182908,existing
+Modern Animated Movies,164,123.0,The Tale of Despereaux,2008,tt0420238,existing
+Modern Animated Movies,165,124.0,The Boxtrolls,2014,tt0787474,existing
+Modern Animated Movies,166,125.0,ParaNorman,2012,tt1623288,existing
+Modern Animated Movies,167,126.0,Kubo and the Two Strings,2016,tt4302938,existing
+Modern Animated Movies,168,127.0,Fantastic Mr. Fox,2009,tt0432283,existing
+Modern Animated Movies,169,128.0,Isle of Dogs,2018,tt5104604,existing
+Modern Animated Movies,170,129.0,Frankenweenie,2012,tt1142977,existing
+Modern Animated Movies,171,130.0,Wolfwalkers,2020,tt5198068,existing
+Modern Animated Movies,172,131.0,Song of the Sea,2014,tt1865505,existing
+Modern Animated Movies,173,132.0,The Secret of Kells,2009,tt0485601,existing
+Modern Animated Movies,174,133.0,Over the Moon,2020,tt7488208,existing
+Modern Animated Movies,175,134.0,A Monster in Paris,2011,tt0961097,existing
+Modern Animated Movies,176,135.0,Early Man,2018,tt4701724,existing
+Modern Animated Movies,177,,The Sea Beast,2022,tt9288046,pilot2_addition
+Modern Animated Movies,178,,Ron's Gone Wrong,2021,tt7504818,pilot2_addition
+Modern Animated Movies,179,,Nimona,2023,tt19500164,pilot2_addition
+Modern Animated Movies,180,,Flow,2024,tt4772188,pilot2_addition
+Modern Animated Movies,181,,Guillermo del Toro's Pinocchio,2022,tt1488589,pilot2_addition
+Modern Animated Movies,182,,Transformers One,2024,tt8864596,pilot2_addition
+Modern Animated Movies,183,,Wish,2023,tt11304740,pilot2_addition
+Modern Animated Movies,184,,Lightyear,2022,tt10298810,pilot2_addition
+Modern Animated Movies,185,,Hop,2011,tt1411704,pilot2_addition
+Modern Animated Movies,186,,Coraline,2009,tt0327597,pilot3 editorial addition
+Modern Animated Movies,187,,Luck,2022,tt7214954,pilot3 editorial addition
+Modern Animated Movies,188,,DC League of Super-Pets,2022,tt8912936,pilot3 editorial addition
+Modern Animated Movies,189,,Wish Dragon,2021,tt5562070,pilot3 editorial addition
+Modern Animated Movies,190,,Steven Universe: The Movie,2019,tt10515852,pilot3 editorial addition
+Modern Animated Movies,191,,Chip 'n Dale: Rescue Rangers,2022,tt3513500,pilot3 editorial addition
+Modern Animated Movies,192,,Back to the Outback,2021,tt13575806,pilot3 editorial addition
+Modern Animated Movies,193,,Wallace & Gromit: Vengeance Most Fowl,2024,tt17163970,pilot3 editorial addition
+Modern Animated Movies,194,,Marcel the Shell with Shoes On,2022,tt15339456,pilot3 editorial addition
+Modern Animated Movies,195,,Vivo,2021,tt6338498,pilot3 editorial addition
+Modern Animated Movies,196,,Missing Link,2019,tt6348138,pilot3 editorial addition
+Modern Animated Movies,197,,We Bare Bears: The Movie,2020,tt10474606,pilot3 editorial addition
+Modern Animated Movies,198,,Looney Tunes: Back in Action,2003,tt0318155,pilot3 editorial addition
+Modern Animated Movies,199,,Astro Boy,2009,tt0375568,pilot3 editorial addition
+Modern Animated Movies,200,,Scooby-Doo! and KISS: Rock and Roll Mystery,2015,tt4717798,pilot3 editorial addition
+Modern Animated Movies,201,,Scooby-Doo! and the Loch Ness Monster,2004,tt0418141,pilot3 editorial addition
+Modern Animated Movies,202,,Scooby-Doo on Zombie Island,1998,tt0166792,pilot3 editorial addition
+Modern Animated Movies,203,,Scooby-Doo! and the Witch's Ghost,1999,tt0196931,pilot3 editorial addition
+Modern Animated Movies,204,,Phineas and Ferb the Movie: Across the 2nd Dimension,2011,tt1825918,pilot3 editorial addition
+Modern Animated Movies,205,,Phineas and Ferb the Movie: Candace Against the Universe,2020,tt1817232,pilot3 editorial addition
+Modern Animated Movies,206,,Curious George,2006,tt0381971,pilot3 editorial addition
+Modern Animated Movies,207,,Hilda and the Mountain King,2021,tt15777864,pilot3 editorial addition
+Modern Animated Movies,208,,Hey Arnold! The Jungle Movie,2018,tt5257726,pilot3 editorial addition
+Family Favorites,1,1.0,Jumanji,1995,tt0113497,existing
+Family Favorites,2,2.0,Jumanji: Welcome to the Jungle,2017,tt2283362,existing
+Family Favorites,3,3.0,Jumanji: The Next Level,2019,tt7975244,existing
+Family Favorites,4,4.0,Sonic the Hedgehog,2020,tt3794354,existing
+Family Favorites,5,5.0,Sonic the Hedgehog 2,2022,tt12412888,existing
+Family Favorites,6,6.0,Sonic the Hedgehog 3,2024,tt18259086,existing
+Family Favorites,7,7.0,The Sandlot,1993,tt0108037,existing
+Family Favorites,8,8.0,Hook,1991,tt0102057,existing
+Family Favorites,9,9.0,The Goonies,1985,tt0089218,existing
+Family Favorites,10,,The Wizard of Oz,1939,tt0032138,pilot2_addition
+Family Favorites,11,,Labyrinth,1986,tt0091369,pilot2_addition
+Family Favorites,12,10.0,Doctor Dolittle,1998,tt0118998,existing
+Family Favorites,13,11.0,Dr. Dolittle 2,2001,tt0240462,existing
+Family Favorites,14,12.0,Matilda,1996,tt0117008,existing
+Family Favorites,15,13.0,Mrs. Doubtfire,1993,tt0107614,existing
+Family Favorites,16,14.0,George of the Jungle,1997,tt0119190,existing
+Family Favorites,17,15.0,MouseHunt,1997,tt0119715,existing
+Family Favorites,18,16.0,Flubber,1997,tt0119137,existing
+Family Favorites,19,17.0,The Mighty Ducks,1992,tt0104868,existing
+Family Favorites,20,18.0,D2: The Mighty Ducks,1994,tt0109520,existing
+Family Favorites,21,19.0,D3: The Mighty Ducks,1996,tt0116000,existing
+Family Favorites,22,20.0,"Honey, I Shrunk the Kids",1989,tt0097523,existing
+Family Favorites,23,21.0,"Honey, I Blew Up the Kid",1992,tt0104437,existing
+Family Favorites,24,,Alvin and the Chipmunks,2007,tt0952640,proposed addition
+Family Favorites,25,,Alvin and the Chipmunks: The Squeakquel,2009,tt1231580,proposed addition
+Family Favorites,26,,Alvin and the Chipmunks: Chipwrecked,2011,tt1615918,proposed addition
+Family Favorites,27,,Alvin and the Chipmunks: The Road Chip,2015,tt2974918,proposed addition
+Family Favorites,28,,Garfield,2004,tt0356634,pilot2_addition
+Family Favorites,29,22.0,Angels in the Outfield,1994,tt0109127,existing
+Family Favorites,30,23.0,Holes,2003,tt0311289,existing
+Family Favorites,31,24.0,Beethoven,1992,tt0103786,existing
+Family Favorites,32,25.0,Beethoven's 2nd,1993,tt0106375,existing
+Family Favorites,33,26.0,Space Jam,1996,tt0117705,existing
+Family Favorites,34,27.0,Free Willy,1993,tt0106965,existing
+Family Favorites,35,28.0,Free Willy 2: The Adventure Home,1995,tt0113114,existing
+Family Favorites,36,29.0,Casper,1995,tt0112642,existing
+Family Favorites,37,,Scooby-Doo,2002,tt0267913,user approved Halloween crossover
+Family Favorites,38,,Scooby-Doo 2: Monsters Unleashed,2004,tt0331632,user approved Halloween crossover
+Family Favorites,39,30.0,G-Force,2009,tt0436339,existing
+Family Favorites,40,31.0,Journey to the Center of the Earth,2008,tt0373051,existing
+Family Favorites,41,32.0,Journey 2: The Mysterious Island,2012,tt1397514,existing
+Family Favorites,42,33.0,Peter Rabbit,2018,tt5117670,existing
+Family Favorites,43,34.0,Peter Rabbit 2: The Runaway,2021,tt8376234,existing
+Family Favorites,44,35.0,The Smurfs,2011,tt0472181,existing
+Family Favorites,45,36.0,The Smurfs 2,2013,tt2017020,existing
+Family Favorites,46,37.0,Homeward Bound: The Incredible Journey,1993,tt0107131,existing
+Family Favorites,47,38.0,Homeward Bound II: Lost in San Francisco,1996,tt0116552,existing
+Family Favorites,48,39.0,Air Bud,1997,tt0118570,existing
+Family Favorites,49,40.0,Small Soldiers,1998,tt0122718,existing
+Family Favorites,50,,Teenage Mutant Ninja Turtles,1990,tt0100758,pilot2_addition
+Family Favorites,51,,Teenage Mutant Ninja Turtles II: The Secret of the Ooze,1991,tt0103060,pilot2_addition
+Family Favorites,52,41.0,Blank Check,1994,tt0109287,existing
+Family Favorites,53,42.0,Dennis the Menace,1993,tt0106701,existing
+Family Favorites,54,43.0,Ri¢hie Ri¢h,1994,tt0110989,existing
+Family Favorites,55,44.0,E.T. the Extra-Terrestrial,1982,tt0083866,existing
+Family Favorites,56,45.0,Night at the Museum,2006,tt0477347,existing
+Family Favorites,57,46.0,Night at the Museum: Battle of the Smithsonian,2009,tt1078912,existing
+Family Favorites,58,47.0,Night at the Museum: Secret of the Tomb,2014,tt2692250,existing
+Family Favorites,59,48.0,Cool Runnings,1993,tt0106611,existing
+Family Favorites,60,49.0,The Muppets,2011,tt1204342,existing
+Family Favorites,61,50.0,The Muppet Movie,1979,tt0079588,existing
+Family Favorites,62,51.0,Muppets Most Wanted,2014,tt2281587,existing
+Family Favorites,63,52.0,The Little Rascals,1994,tt0110366,existing
+Family Favorites,64,53.0,Little Giants,1994,tt0110364,existing
+Family Favorites,65,54.0,The Big Green,1995,tt0112499,existing
+Family Favorites,66,55.0,The Parent Trap,1998,tt0120783,existing
+Family Favorites,67,,The Parent Trap,1961,tt0055277,pilot3 editorial addition
+Family Favorites,68,56.0,The Princess Bride,1987,tt0093779,existing
+Family Favorites,69,,Stardust,2007,tt0486655,pilot2_addition
+Family Favorites,70,57.0,School of Rock,2003,tt0332379,existing
+Family Favorites,71,58.0,The Borrowers,1997,tt0118755,existing
+Family Favorites,72,59.0,Big,1988,tt0094737,existing
+Family Favorites,73,60.0,The NeverEnding Story,1984,tt0088323,existing
+Family Favorites,74,61.0,Babe,1995,tt0112431,existing
+Family Favorites,75,62.0,Willy Wonka & the Chocolate Factory,1971,tt0067992,existing
+Family Favorites,76,63.0,Charlie and the Chocolate Factory,2005,tt0367594,existing
+Family Favorites,77,64.0,Wonka,2023,tt6166392,existing
+Family Favorites,78,65.0,The Karate Kid,1984,tt0087538,existing
+Family Favorites,79,,The Karate Kid Part II,1986,tt0091326,pilot2_addition
+Family Favorites,80,,The Karate Kid Part III,1989,tt0097647,pilot2_addition
+Family Favorites,81,66.0,The Karate Kid,2010,tt1155076,existing
+Family Favorites,82,67.0,Paddington,2014,tt1109624,existing
+Family Favorites,83,68.0,Paddington 2,2017,tt4468740,existing
+Family Favorites,84,69.0,Paddington in Peru,2024,tt5822536,existing
+Family Favorites,85,70.0,The Indian in the Cupboard,1995,tt0113419,existing
+Family Favorites,86,71.0,The Secret Garden,1993,tt0108071,existing
+Family Favorites,87,72.0,The Pagemaster,1994,tt0110763,existing
+Family Favorites,88,73.0,Heavyweights,1995,tt0110006,existing
+Family Favorites,89,74.0,Rookie of the Year,1993,tt0107985,existing
+Family Favorites,90,75.0,Adventures in Babysitting,1987,tt0092513,existing
+Family Favorites,91,76.0,The Cat in the Hat,2003,tt0312528,existing
+Family Favorites,92,77.0,Harriet the Spy,1996,tt0116493,existing
+Family Favorites,93,78.0,Inspector Gadget,1999,tt0141369,existing
+Family Favorites,94,79.0,The Flintstones,1994,tt0109813,existing
+Family Favorites,95,80.0,The Flintstones in Viva Rock Vegas,2000,tt0158622,existing
+Family Favorites,96,81.0,Fly Away Home,1996,tt0116329,existing
+Family Favorites,97,82.0,The BFG,2016,tt3691740,existing
+Family Favorites,98,83.0,Percy Jackson & the Olympians: The Lightning Thief,2010,tt0814255,existing
+Family Favorites,99,84.0,Percy Jackson: Sea of Monsters,2013,tt1854564,existing
+Family Favorites,100,85.0,Harry Potter and the Philosopher's Stone,2001,tt0241527,existing
+Family Favorites,101,86.0,Harry Potter and the Chamber of Secrets,2002,tt0295297,existing
+Family Favorites,102,87.0,Harry Potter and the Prisoner of Azkaban,2004,tt0304141,existing
+Family Favorites,103,88.0,Harry Potter and the Goblet of Fire,2005,tt0330373,existing
+Family Favorites,104,89.0,Harry Potter and the Order of the Phoenix,2007,tt0373889,existing
+Family Favorites,105,90.0,Harry Potter and the Half-Blood Prince,2009,tt0417741,existing
+Family Favorites,106,91.0,Harry Potter and the Deathly Hallows: Part 1,2010,tt0926084,existing
+Family Favorites,107,92.0,Harry Potter and the Deathly Hallows: Part 2,2011,tt1201607,existing
+Family Favorites,108,93.0,Back to the Future,1985,tt0088763,existing
+Family Favorites,109,94.0,Back to the Future Part II,1989,tt0096874,existing
+Family Favorites,110,95.0,Back to the Future Part III,1990,tt0099088,existing
+Family Favorites,111,96.0,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",2005,tt0363771,existing
+Family Favorites,112,97.0,The Chronicles of Narnia: Prince Caspian,2008,tt0499448,existing
+Family Favorites,113,98.0,The Chronicles of Narnia: The Voyage of the Dawn Treader,2010,tt0980970,existing
+Family Favorites,114,,Maleficent,2014,tt1587310,pilot2_addition
+Family Favorites,115,,Maleficent: Mistress of Evil,2019,tt4777008,pilot2_addition
+Family Favorites,116,,Alice in Wonderland,2010,tt1014759,pilot2_addition
+Family Favorites,117,,Alice Through the Looking Glass,2016,tt2567026,pilot2_addition
+Family Favorites,118,99.0,Spy Kids,2001,tt0227538,existing
+Family Favorites,119,100.0,Spy Kids 2: The Island of Lost Dreams,2002,tt0287717,existing
+Family Favorites,120,101.0,Spy Kids 3-D: Game Over,2003,tt0338459,existing
+Family Favorites,121,,Sky High,2005,tt0405325,pilot2_addition
+Family Favorites,122,,The Adventures of Sharkboy and Lavagirl,2005,tt0424774,pilot2_addition
+Family Favorites,123,102.0,The Princess Diaries,2001,tt0247638,existing
+Family Favorites,124,103.0,The Princess Diaries 2: Royal Engagement,2004,tt0368933,existing
+Family Favorites,125,,A Cinderella Story,2004,tt0356470,pilot2_addition
+Family Favorites,126,,Another Cinderella Story,2008,tt1071358,pilot2_addition
+Family Favorites,127,,High School Musical,2006,tt0475293,pilot2_addition
+Family Favorites,128,,High School Musical 2,2007,tt0810900,pilot2_addition
+Family Favorites,129,,High School Musical 3: Senior Year,2008,tt0962726,pilot2_addition
+Family Favorites,130,104.0,Freaky Friday,2003,tt0322330,existing
+Family Favorites,131,105.0,Freakier Friday,2025,tt31956415,existing
+Family Favorites,132,106.0,Cheaper by the Dozen,2003,tt0349205,existing
+Family Favorites,133,107.0,Cheaper by the Dozen 2,2005,tt0452598,existing
+Family Favorites,134,108.0,Nanny McPhee,2005,tt0396752,existing
+Family Favorites,135,109.0,Nanny McPhee and the Big Bang,2010,tt1415283,existing
+Family Favorites,136,110.0,Diary of a Wimpy Kid,2010,tt1196141,existing
+Family Favorites,137,111.0,Diary of a Wimpy Kid: Rodrick Rules,2011,tt1650043,existing
+Family Favorites,138,112.0,Diary of a Wimpy Kid: Dog Days,2012,tt2023453,existing
+Family Favorites,139,113.0,Agent Cody Banks,2003,tt0313911,existing
+Family Favorites,140,114.0,Agent Cody Banks 2: Destination London,2004,tt0358349,existing
+Family Favorites,141,115.0,3 Ninjas,1992,tt0103596,existing
+Family Favorites,142,116.0,3 Ninjas Kick Back,1994,tt0109015,existing
+Family Favorites,143,117.0,Zathura: A Space Adventure,2005,tt0406375,existing
+Family Favorites,144,118.0,Peter Pan,2003,tt0316396,existing
+Family Favorites,145,119.0,Lemony Snicket's A Series of Unfortunate Events,2004,tt0339291,existing
+Family Favorites,146,120.0,The Spiderwick Chronicles,2008,tt0416236,existing
+Family Favorites,147,121.0,Bridge to Terabithia,2007,tt0398808,existing
+Family Favorites,148,122.0,Race to Witch Mountain,2009,tt1075417,existing
+Family Favorites,149,123.0,Earth to Echo,2014,tt2183034,existing
+Family Favorites,150,124.0,The Kid Who Would Be King,2019,tt6811018,existing
+Family Favorites,151,125.0,Mary Poppins,1964,tt0058331,existing
+Family Favorites,152,126.0,Mary Poppins Returns,2018,tt5028340,existing
+Family Favorites,153,127.0,Enchanted,2007,tt0461770,existing
+Family Favorites,154,128.0,Disenchanted,2022,tt1596342,existing
+Family Favorites,155,129.0,Good Burger,1997,tt0119215,existing
+Family Favorites,156,130.0,Good Burger 2,2023,tt25289836,existing
+Family Favorites,157,131.0,A Little Princess,1995,tt0113670,existing
+Family Favorites,158,132.0,Wonder,2017,tt2543472,existing
+Family Favorites,159,133.0,Secondhand Lions,2003,tt0327137,existing
+Family Favorites,160,134.0,101 Dalmatians,1996,tt0115433,existing
+Family Favorites,161,135.0,102 Dalmatians,2000,tt0211181,existing
+Family Favorites,162,136.0,Stuart Little,1999,tt0164912,existing
+Family Favorites,163,137.0,Stuart Little 2,2002,tt0243585,existing
+Family Favorites,164,138.0,Ernest Goes to Camp,1987,tt0092974,existing
+Family Favorites,165,139.0,Ernest Goes to Jail,1990,tt0099512,existing
+Family Favorites,166,140.0,Ernest Saves Christmas,1988,tt0095107,existing
+Family Favorites,167,141.0,Ernest Scared Stupid,1991,tt0101821,existing
+Family Favorites,168,142.0,Snow Dogs,2002,tt0281373,existing
+Family Favorites,169,143.0,Eight Below,2006,tt0397313,existing
+Family Favorites,170,144.0,Racing Stripes,2005,tt0376105,existing
+Family Favorites,171,145.0,Because of Winn-Dixie,2005,tt0317132,existing
+Family Favorites,172,146.0,Hotel for Dogs,2009,tt0785006,existing
+Family Favorites,173,147.0,Cats & Dogs,2001,tt0239395,existing
+Family Favorites,174,148.0,Beverly Hills Chihuahua,2008,tt1014775,existing
+Family Favorites,175,149.0,Clifford the Big Red Dog,2021,tt2397461,existing
+Family Favorites,176,150.0,A Dog's Purpose,2017,tt1753383,existing
+Family Favorites,177,,Marley & Me,2008,tt0822832,pilot2_addition
+Family Favorites,178,,Hachi: A Dog's Tale,2009,tt1028532,pilot2_addition
+Family Favorites,179,151.0,The Call of the Wild,2020,tt7504726,existing
+Family Favorites,180,152.0,Daddy Day Care,2003,tt0317303,existing
+Family Favorites,181,153.0,The Pacifier,2005,tt0395699,existing
+Family Favorites,182,154.0,The Game Plan,2007,tt0492956,existing
+Family Favorites,183,,Mr. Bean's Holiday,2007,tt0453451,pilot2_addition
+Family Favorites,184,,Bean,1997,tt0118689,pilot2_addition
+Family Favorites,185,155.0,Bedtime Stories,2008,tt0960731,existing
+Family Favorites,186,156.0,Tooth Fairy,2010,tt0808510,existing
+Family Favorites,187,157.0,Are We There Yet?,2005,tt0368578,existing
+Family Favorites,188,158.0,The Shaggy Dog,2006,tt0393735,existing
+Family Favorites,189,159.0,Beauty and the Beast,2017,tt2771200,existing
+Family Favorites,190,160.0,Aladdin,2019,tt6139732,existing
+Family Favorites,191,161.0,The Lion King,2019,tt6105098,existing
+Family Favorites,192,162.0,Cinderella,2015,tt1661199,existing
+Family Favorites,193,163.0,The Jungle Book,2016,tt3040964,existing
+Family Favorites,194,164.0,Pete's Dragon,2016,tt2788732,existing
+Family Favorites,195,165.0,Christopher Robin,2018,tt4575576,existing
+Family Favorites,196,166.0,The Little Mermaid,2023,tt5971474,existing
+Family Favorites,197,167.0,Lilo & Stitch,2025,tt11655566,existing
+Family Favorites,198,168.0,YES DAY,2021,tt8521876,existing
+Family Favorites,199,169.0,The Adam Project,2022,tt2463208,existing
+Family Favorites,200,170.0,We Can Be Heroes,2020,tt10600398,existing
+Family Favorites,201,171.0,Big Fat Liar,2002,tt0265298,existing
+Family Favorites,202,172.0,Max Keeble's Big Move,2001,tt0273799,existing
+Family Favorites,203,173.0,Clockstoppers,2002,tt0157472,existing
+Family Favorites,204,174.0,Aliens in the Attic,2009,tt0775552,existing
+Family Favorites,205,175.0,Ramona and Beezus,2010,tt0493949,existing
+Family Favorites,206,176.0,Aquamarine,2006,tt0429591,existing
+Family Favorites,207,177.0,The Kid,2000,tt0219854,existing
+Family Favorites,208,178.0,Like Mike,2002,tt0308506,existing
+Family Favorites,209,,A Minecraft Movie,2025,tt3566834,pilot2_addition
+Family Favorites,210,,We Bought a Zoo,2011,tt1389137,pilot2_addition
+Family Favorites,211,,Hugo,2011,tt0970179,pilot2_addition
+Family Favorites,212,,Explorers,1985,tt0089114,pilot2_addition
+Family Favorites,213,,The Dark Crystal,1982,tt0083791,pilot2_addition
+Family Favorites,214,,Short Circuit,1986,tt0091949,pilot2_addition
+Family Favorites,215,,Short Circuit 2,1988,tt0096101,pilot3 editorial addition
+Family Favorites,216,,Flight of the Navigator,1986,tt0091059,pilot2_addition
+Family Favorites,217,,Descendants,2015,tt3440298,pilot2_addition
+Family Favorites,218,,Descendants 2,2017,tt5117876,pilot2_addition
+Family Favorites,219,,Descendants 3,2019,tt8022928,pilot2_addition
+Family Favorites,220,,Uncle Buck,1989,tt0098554,pilot2_addition
+Family Favorites,221,,Nacho Libre,2006,tt0457510,pilot2_addition
+Family Favorites,222,,Baby's Day Out,1994,tt0109190,pilot2_addition
+Family Favorites,223,,How to Train Your Dragon,2025,tt26743210,pilot2_addition
+Family Favorites,224,,Dumbo,2019,tt3861390,pilot3 editorial addition
+Family Favorites,225,,Oz the Great and Powerful,2013,tt1623205,pilot3 editorial addition
+Family Favorites,226,,Lady and the Tramp,2019,tt8096832,pilot3 editorial addition
+Family Favorites,227,,A Dog's Journey,2019,tt8385474,pilot3 editorial addition
+Family Favorites,228,,Wizards of Waverly Place: The Movie,2009,tt1369845,pilot3 editorial addition
+Family Favorites,229,,A Dog's Way Home,2019,tt7616798,pilot3 editorial addition
+Family Favorites,230,,IF,2024,tt11152168,pilot3 editorial addition
+Family Favorites,231,,Dora and the Lost City of Gold,2019,tt7547410,pilot3 editorial addition
+Family Favorites,232,,Ella Enchanted,2004,tt0327679,pilot3 editorial addition
+Family Favorites,233,,Hannah Montana: The Movie,2009,tt1114677,pilot3 editorial addition
+Family Favorites,234,,Addams Family Values,1993,tt0106220,pilot3 editorial addition
+Family Favorites,235,,Herbie Fully Loaded,2005,tt0400497,pilot3 editorial addition
+Family Favorites,236,,Father of the Bride,1991,tt0101862,pilot3 editorial addition
+Family Favorites,237,,Camp Rock,2008,tt1055366,pilot3 editorial addition
+Family Favorites,238,,The One and Only Ivan,2020,tt3661394,pilot3 editorial addition
+Family Favorites,239,,Charlotte's Web,2006,tt0413895,pilot3 editorial addition
+Family Favorites,240,,Princess Protection Program,2009,tt1196339,pilot3 editorial addition
+Family Favorites,241,,The Lizzie McGuire Movie,2003,tt0306841,pilot3 editorial addition
+Family Favorites,242,,Turner & Hooch,1989,tt0098536,pilot3 editorial addition
+Family Favorites,243,,Roald Dahl's Matilda the Musical,2022,tt3447590,pilot3 editorial addition
+Family Favorites,244,,"Lyle, Lyle, Crocodile",2022,tt14668630,pilot3 editorial addition
+Family Favorites,245,,It Takes Two,1995,tt0113442,pilot3 editorial addition
+Family Favorites,246,,Chitty Chitty Bang Bang,1968,tt0062803,pilot3 editorial addition
+Family Favorites,247,,Dolphin Tale,2011,tt1564349,pilot3 editorial addition
+Family Favorites,248,,Ice Princess,2005,tt0396652,pilot3 editorial addition
+Family Favorites,249,,Teen Beach Movie,2013,tt2325989,pilot3 editorial addition
+Family Favorites,250,,First Daughter,2004,tt0361620,pilot3 editorial addition
+Family Favorites,251,,"Yours, Mine & Ours",2005,tt0443295,pilot3 editorial addition
+Family Favorites,252,,Father of the Bride Part II,1995,tt0113041,pilot3 editorial addition
+Family Favorites,253,,Annie,1982,tt0083564,pilot3 editorial addition
+Family Favorites,254,,Dolphin Tale 2,2014,tt2978462,pilot3 editorial addition
+Family Favorites,255,,Muppet Treasure Island,1996,tt0117110,pilot3 editorial addition
+Family Favorites,256,,Adventures in Babysitting,2016,tt4456850,pilot3 editorial addition
+Family Favorites,257,,Teen Beach 2,2015,tt3764966,pilot3 editorial addition
+Family Favorites,258,,The Thundermans Return,2024,tt26943420,pilot3 editorial addition
+Family Favorites,259,,Black Beauty,1994,tt0109279,pilot3 editorial addition
+Family Favorites,260,,Iron Will,1994,tt0110157,pilot3 editorial addition
+Family Favorites,261,,My Dog Skip,2000,tt0156812,pilot3 editorial addition
+Family Favorites,262,,Twitches,2005,tt0467421,pilot3 editorial addition
+Family Favorites,263,,Twitches Too,2007,tt1017465,pilot3 editorial addition
+Family Favorites,264,,The House with a Clock in Its Walls,2018,tt2119543,pilot3 editorial addition
+Family Favorites,265,,Bedknobs and Broomsticks,1971,tt0066817,pilot3 editorial addition
