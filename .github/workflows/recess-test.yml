@@ -6,11 +6,15 @@ on:
       - 'data/**'
       - '.github/workflows/recess-test.yml'
   workflow_dispatch:
+  schedule:
+    - cron: '47 9 * * *'
 permissions:
   contents: read
+  pages: write
+  id-token: write
 concurrency:
   group: recess-test
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -33,3 +37,36 @@ jobs:
           name: saturday-recess-test
           path: build/
           if-no-files-found: error
+      - name: Validate test manifest and pagination
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('build/test')
+          manifest=json.loads((root/'manifest.json').read_text())
+          assert len(manifest['catalogs'])==11
+          for c in manifest['catalogs']:
+              base=root/'catalog'/c['type']/c['id']
+              all_metas=json.loads((Path('build/review')/(c['id']+'.json')).read_text())['metas']
+              page=json.loads(base.with_suffix('.json').read_text())['metas']
+              assert page==all_metas[:100]
+              for skip in range(0,len(all_metas)+100,100):
+                  assert json.loads((base/('skip='+str(skip)+'.json')).read_text())['metas']==all_metas[skip:skip+100]
+          print('All catalog pages validated')
+          PY
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload test Pages site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy test site
+        id: deployment
+        uses: actions/deploy-pages@v4
